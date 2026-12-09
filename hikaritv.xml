@@ -307,16 +307,6 @@
 		<desc>放送休止</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/101.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch150" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>クラレトレーディング　クラクリーン　フェイスフィットマスク</title>
-		<desc>高機能不織布を使用した４層構造。１枚ずつ個装袋入りのマスクを、同色３０枚入りの４箱セットでお届けします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/150.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch150" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>トップドライ</title>
-		<desc>美容と健康／話題のダイエット商品や、注目の素材を使ったサプリメント、オーラルケア、フィットネス器具など美容と健康をサポートするアイテムをご紹介。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/150.jpg" />
-	</programme>
 	<programme channel="hikaritv-ch150" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>ＴＶ通販出演２８周年　チェンジ　シワ改善＆美白年末特別企画</title>
 		<desc>美白の女王・中島香里さんがプロデュースするコスメブランド「チェンジ」をご紹介。使うたびにお肌のハリや輝きが増してあなたの内側に自信を芽生えさせます。</desc>
@@ -570,15 +560,15 @@
 		<desc>電子レンジであたためるだけ！ぽかぽかの快適温度が続き、繰り返し何度も使える便利な湯たんぽをご紹介。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/150.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch151" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>健康的に暮らせる空間を キララエアー</title>
-		<desc>快適だけでなく、安心して健康的に暮らせる美しい空間を作りたいという思いで誕生したブランド。暮らしをキラリと輝かすアイテムにご注目を！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/151.jpg" />
+	<programme channel="hikaritv-ch150" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>レジェンド松下の浸透して落とすカビ取り剤「カビパッチ」</title>
+		<desc>キッチン、浴室などの水まわりや外壁など、屋内外の黒カビ・黒ズミをスッキリ分解除去。優れた浸透力は必見！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/150.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch151" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>ベストセラー  IKKO 美容革命 サイムダン</title>
-		<desc>美のカリスマIKKOさんと伝統韓方の「サイムダン化粧品」のコラボレーションにより誕生した「サイムダン プレミアム」のスキンケア、メイクアイテム等をご紹介します。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/151.jpg" />
+	<programme channel="hikaritv-ch150" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>浜田ママ魔法のクイック料理「高圧力鍋」ワンダーシェフ</title>
+		<desc>内面フッ素樹脂加工で使いやすく、短時間で美味しく調理ができる高圧力鍋。充実のレシピ付きセットでお届け！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/150.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch151" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>輝く大人の華やかデイリー「MASAGO」</title>
@@ -820,10 +810,15 @@
 		<desc>料理研究家、Ｊ.ノリツグさん監修のグルメをお届け。簡単なのに本格的なメニューの数々に、毎日のレシピの幅がグンと広がります。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/151.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch153" start="20261208220000 +0000" stop="20261209000000 +0000">
-		<title>GSTVリピート放送</title>
-		<desc>人気のあった商品をアンコール放送！  ※放送スケジュールはやむをえず変更させていただくことがございます。ご了承下さい。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/153.jpg" />
+	<programme channel="hikaritv-ch151" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>森永製菓 おいしく 楽しく 続ける健康習慣</title>
+		<desc>毎日の健康習慣におすすめ。おいしくて続けやすい「森永製菓」の商品をご紹介します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/151.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch151" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>アウトドアブランド Carney（カーニー）</title>
+		<desc>“ソトアソビコーディネーター”ユリエさんのライフスタイルをイメージした、アウトドアライフを楽しむアイデア満載なアイテムが登場！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/151.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch153" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>麗しの宝石ショッピング</title>
@@ -1045,63 +1040,15 @@
 		<desc>人気のあった商品をアンコール放送！  ※放送スケジュールはやむをえず変更させていただくことがございます。ご了承下さい。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/153.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch154" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>バルコスＴＶショッピング</title>
-		<desc>【受付番号】0120-386-312
-【本日の商品】
-    ■「ポンテピッコラ」財布とポシェット・セット
-　　 特別価格 10000円（税込）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	<programme channel="hikaritv-ch153" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>麗しの宝石ショッピング</title>
+		<desc>ダイヤモンドにパールにカラーストーン、いろんなジュエリーを取り揃えて、おすすめをご紹介します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/153.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch154" start="20261208230000 +0000" stop="20261208230500 +0000">
-		<title>ショッピングアワー</title>
-		<desc>美爽煌茶　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261208230500 +0000" stop="20261208232000 +0000">
-		<title>エムズサイエンス　TVショッピング</title>
-		<desc>【商品名】ヘアーラッシュプロ
-【受付電話番号】0120-931-866</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261208232000 +0000" stop="20261208232500 +0000">
-		<title>SHOP STYLECAST</title>
-		<desc>【受付番号】　
-　0120-779-266
-【本日の商品】
-・SIXPAD FootFit 3  43，780円（税込）
-・SIXPAD FootFit 3  Heat  74，800円（税込）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261208232500 +0000" stop="20261208233000 +0000">
-		<title>ショッピングアワー</title>
-		<desc>ダイト薬品　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261208233000 +0000" stop="20261208234500 +0000">
-		<title>セレスタショッピング</title>
-		<desc>【受付番号】　0120-779-266　（24時間受付）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261208234500 +0000" stop="20261209000000 +0000">
-		<title>セレスタショッピング</title>
-		<desc>【受付番号】　0120-779-266　（24時間受付）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261209000000 +0000" stop="20261209000500 +0000">
-		<title>ショッピングアワー</title>
-		<desc>野草酵素　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261209000500 +0000" stop="20261209003500 +0000">
-		<title>人力車が行く！ヒットの裏側ウラドリ</title>
-		<desc>【受付番号】　0120-517-888</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch154" start="20261209003500 +0000" stop="20261209004000 +0000">
-		<title>ショッピングアワー</title>
-		<desc>イタドリ　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	<programme channel="hikaritv-ch153" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>麗しの宝石ショッピングConnect</title>
+		<desc>お気に入りのジュエリー見つかりました？お得なジュエリーをまだまだ紹介しますよ、お見逃しなく。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/153.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch154" start="20261209004000 +0000" stop="20261209011000 +0000">
 		<title>スマイルショッピング</title>
@@ -2189,43 +2136,81 @@
 		<desc>美爽煌茶　他</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261208224500 +0000" stop="20261208230000 +0000">
+	<programme channel="hikaritv-ch154" start="20261210230500 +0000" stop="20261210232000 +0000">
 		<title>日本生薬漢方　TVショッピング</title>
 		<desc>【商品】千萬之素
 【問い合わせ】0120-150-419</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261208230000 +0000" stop="20261208233000 +0000">
+	<programme channel="hikaritv-ch154" start="20261210232000 +0000" stop="20261210232500 +0000">
+		<title>SHOP STYLECAST</title>
+		<desc>【受付番号】　
+　0120-779-266
+【本日の商品】
+・SIXPAD FootFit 3  43,780円（税込）
+・SIXPAD FootFit 3  Heat  74,800円（税込）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261210232500 +0000" stop="20261210233000 +0000">
+		<title>ショッピングアワー</title>
+		<desc>一望百景　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261210233000 +0000" stop="20261211000000 +0000">
 		<title>毎日骨ケアMBP</title>
 		<desc>【受付番号】　0120-41-5252</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>バルコスＴＶショッピング</title>
-		<desc>【受付番号】0120-4-11312
-【本日の商品】
-    ■金運財布「カバロ・ベルデ」　特別価格 9999円（税込）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch155" start="20261209000000 +0000" stop="20261209000500 +0000">
+	<programme channel="hikaritv-ch154" start="20261211000000 +0000" stop="20261211000500 +0000">
 		<title>ショッピングアワー</title>
 		<desc>世田谷自然食品　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261209000500 +0000" stop="20261209002000 +0000">
-		<title>セレスタショッピング</title>
-		<desc>【受付番号】　0120-779-266　（24時間受付）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+	<programme channel="hikaritv-ch154" start="20261211000500 +0000" stop="20261211003500 +0000">
+		<title>スマイルショッピング</title>
+		<desc>【受付番号】  0120-04-9898
+【本日の商品】
+　■毎日元気 三陸の海の恵み「脳内核酸」　　3個合計通常価格 21885円のところ、特別価格 17901円（税込・送料無料）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261209002000 +0000" stop="20261209003500 +0000">
-		<title>セレスタショッピング</title>
-		<desc>【受付番号】　0120-779-266　（24時間受付）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+	<programme channel="hikaritv-ch154" start="20261211003500 +0000" stop="20261211004000 +0000">
+		<title>ショッピングアワー</title>
+		<desc>野草酵素　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch155" start="20261209003500 +0000" stop="20261209004000 +0000">
+	<programme channel="hikaritv-ch154" start="20261211004000 +0000" stop="20261211004500 +0000">
+		<title>ベルーナグルメTVショッピング</title>
+		<desc>【受付番号】0120-330-337
+【本日の商品】
+ 　■ベルーナおせち 「結」　特別価格 10800円（税込・送料無料）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261211004500 +0000" stop="20261211005000 +0000">
 		<title>ショッピングアワー</title>
 		<desc>スカイネット　他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261211005000 +0000" stop="20261211005500 +0000">
+		<title>ベルーナグルメTVショッピング</title>
+		<desc>【受付番号】0120-00-4155</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261211005500 +0000" stop="20261211010000 +0000">
+		<title>SHOP STYLECAST</title>
+		<desc>【受付番号】　
+　0120-779-266
+【本日の商品】
+・SIXPAD FootFit 3  43,780円（税込）
+・SIXPAD FootFit 3  Heat  74,800円（税込）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch154" start="20261211010000 +0000" stop="20261211010500 +0000">
+		<title>SHOP STYLECAST</title>
+		<desc>【受付番号】　0120-779-266
+【本日の商品】ＭＴＧ「五島の椿」
+　「２カ月実感セット」7750円（税込）
+　　　椿酵母せっけん110g 椿酵母オイル30ml</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/154.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch155" start="20261209004000 +0000" stop="20261209011000 +0000">
 		<title>毎日骨ケアMBP</title>
@@ -2800,35 +2785,56 @@
 		<desc>【受付番号】　0120-41-5252</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>Dining With the Chef</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>サントリーテレビショッピング</title>
+		<desc>【受付番号】0120-005-005
+【本日の商品】
+ サントリーテレビショッピング「オメガエイドPLUS」
+ 通常価格6480円のところ、定期お届けコース価格5832円（税込・送料無…</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>NHK NEWSLINE</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261211000000 +0000" stop="20261211000500 +0000">
+		<title>ショッピングアワー</title>
+		<desc>わさシボール　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261208233000 +0000" stop="20261208234500 +0000">
-		<title>Activate Your Japanese!</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261211000500 +0000" stop="20261211001000 +0000">
+		<title>ショッピングアワー</title>
+		<desc>ベルーナ　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261208234500 +0000" stop="20261208235500 +0000">
-		<title>Dig More Japan</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261211001000 +0000" stop="20261211001500 +0000">
+		<title>ショッピングアワー</title>
+		<desc>ベルーナ　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261208235500 +0000" stop="20261209000000 +0000">
-		<title>Dining with the Chef mini</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261211001500 +0000" stop="20261211002000 +0000">
+		<title>SHOP STYLECAST</title>
+		<desc>【受付番号】　0120-779-266
+【本日の商品】ＭＴＧ「五島の椿」
+　「２カ月実感セット」7750円（税込）
+　　　椿酵母せっけん110g 椿酵母オイル30ml</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch181" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>NHK NEWSLINE</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	<programme channel="hikaritv-ch155" start="20261211002000 +0000" stop="20261211002500 +0000">
+		<title>ショッピングアワー</title>
+		<desc>ベルーナ　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch155" start="20261211002500 +0000" stop="20261211003000 +0000">
+		<title>ショッピングアワー</title>
+		<desc>スカイネット　他</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch155" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>毎日骨ケアMBP</title>
+		<desc>【受付番号】　0120-41-5252</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch155" start="20261211010000 +0000" stop="20261211010500 +0000">
+		<title>ベリーベスト  アスベスト健康被害訴訟</title>
+		<desc>【問い合わせ】0120-70‐7000</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/155.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch181" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>Dive in Tokyo</title>
@@ -3380,20 +3386,25 @@
 		<desc />
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch182" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>アジア・トゥデイ [再]</title>
-		<desc>身近でホットなアジアの話題をいち早く現場からお届けするニュース番組。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_JRYZ_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch181" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>Backstage Japan</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch182" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>中国新聞</title>
-		<desc>欄目宗旨是向全球華人傳遞最新、最快、最權威的新聞資訊。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_ZGXW_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch181" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>NHK NEWSLINE</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch182" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>今日関注 [再]</title>
-		<desc>緊密跟蹤国内外重大新聞事件、新聞話題，邀請国内外一流的專家和高級官員，梳理新聞來龍去脈，分析新聞背後的新聞，評論新聞事件的影響和發展趨勢。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_JRGZ_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch181" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>Today's Close-Up</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch181" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>NHK NEWSLINE</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/181.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch182" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>今日環球</title>
@@ -3740,10 +3751,20 @@
 		<desc>欄目宗旨是向全球華人傳遞最新、最快、最權威的新聞資訊。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_ZGXW_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch251" start="20261208211500 +0000" stop="20261208231500 +0000">
-		<title>如懿伝〜紫禁城に散る宿命の王妃〜 #33〜34（全87話）</title>
-		<desc>中国宮廷時代劇の最高峰！清朝最盛期の後宮で、一つの愛を貫き、誇り高く生きた実在の皇后を巡る愛憎劇。人気俳優が豪華共演した大ヒットドラマ。(全87話)</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/251/251_251_2612_D26216_17.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch182" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>今日関注 [再]</title>
+		<desc>緊密跟蹤国内外重大新聞事件、新聞話題，邀請国内外一流的專家和高級官員，梳理新聞來龍去脈，分析新聞背後的新聞，評論新聞事件的影響和發展趨勢。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_JRGZ_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch182" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>今日環球</title>
+		<desc>節目以「全球視野，全新資訊，全景報道，權威觀點」為觀念，傾力打造重磅新聞節目，帯観衆「從中国，看世界」。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_JRHQ_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch182" start="20261211010000 +0000" stop="20261211011200 +0000">
+		<title>日本新聞 [二][再]</title>
+		<desc>日本国内のその日のニュースを中国語で放送する「大富」の自主制作番組。在日中国人社会の動向などもお伝えします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/182/182_182_RBXW_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch251" start="20261208231500 +0000" stop="20261209011500 +0000">
 		<title>黒いチューリップ</title>
@@ -3895,10 +3916,10 @@
 		<desc>中国宮廷時代劇の最高峰！清朝最盛期の後宮で、一つの愛を貫き、誇り高く生きた実在の皇后を巡る愛憎劇。人気俳優が豪華共演した大ヒットドラマ。(全87話)</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/251/251_251_2612_D26216_19.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch252" start="20261208211500 +0000" stop="20261208232500 +0000">
-		<title>ディープ・ソロウ　親子の絆 [字]</title>
-		<desc>一攫千金を夢見て金を探し続けた親子の哀しき愛憎を綴るウエスタン・スリラー！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/252/252_252_252_TH00000484_00000.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch251" start="20261210230500 +0000" stop="20261211011500 +0000">
+		<title>アラン・ドロンのゾロ</title>
+		<desc>アラン・ドロン主演。米国の作家ジョンストン・マッカレーが創造した義賊“怪傑ゾロ”の活躍を描いた、痛快冒険アドベンチャー。英語（インターナショナル）版で放送。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/251/251_251_2612_180094.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch252" start="20261208232500 +0000" stop="20261209020000 +0000">
 		<title>パッセンジャー(2016) [吹]</title>
@@ -4031,15 +4052,10 @@
 		<desc>復讐に燃える女刑事たちが香港の闇を撃つ！華麗なアクションが炸裂する痛快活劇!!</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/252/252_252_252_TH00000547_00000.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch260" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>古畑任三郎（第3シリーズ）＜デジタルリマスター版＞ #11(終)</title>
-		<desc>＜第11話＞「最も危険なゲーム・後編」ゲスト：江口洋介　田村正和主演「古畑任三郎」第３シリーズをデジタルリマスター版で放送！（1999年・本編46分）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/260/260_260_260NH00013904.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch260" start="20261208230000 +0000" stop="20261208231500 +0000">
-		<title>ロケ地探訪 旅めぐり #2 京都・嵯峨野編</title>
-		<desc>映画の撮影に使われたロケ地を巡る映画ファン必見の紀行番組。#2　京都・嵯峨野編　嵐山渡月橋・中ノ島橋・竹林の小径・大河内山荘庭園・平野屋・落合ほか</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/260/260_260_260NH00014101.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch252" start="20261210231500 +0000" stop="20261211020000 +0000">
+		<title>ミシシッピー・バーニング [字]</title>
+		<desc>鬼才アラン・パーカー監督が、60年代のアメリカ南部の人種差別問題を描いた社会派サスペンス</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/252/252_252_252_THGSAS8JP3_00000.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch260" start="20261208231500 +0000" stop="20261209013000 +0000">
 		<title>砂の器　総集編（主演・仲代達矢）</title>
@@ -4206,10 +4222,10 @@
 		<desc>出演：勝新太郎／仲代達矢／石原裕次郎　岡田以蔵の半生を軸に、激動の幕末を生きた男たちの物語を描く。（1969年　140分）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/260/260_260_260NH00006773.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch261" start="20261208222000 +0000" stop="20261209003000 +0000">
-		<title>ファーストキス　1ST KISS【坂元裕二脚本／松たか子　松村北斗出演】</title>
-		<desc>松たか子×松村北斗初共演。脚本家・坂元裕二が贈る、永遠のラブストーリー。共演：吉岡里帆　森七菜　YOU(25年・127分）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/261/261_261_NECO_202612_079.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch260" start="20261210234000 +0000" stop="20261211013000 +0000">
+		<title>松本清張　球形の荒野（主演・若村麻由美）</title>
+		<desc>出演：若村麻由美／田中実／河内桃子　松本清張の傑作ミステリーを若村麻由美主演でドラマ化（1992年　93分）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/260/260_260_260NH00000555.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch261" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>インフォメーション</title>
@@ -4427,15 +4443,10 @@
 		<desc>明治時代の福井県を舞台に、メガネ産業の礎を築いた職人の情熱と彼らを支える家族の愛を描く。出演：北乃きい(23年・123分)</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/261/261_261_NECO_202612_062.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch280" start="20261208212000 +0000" stop="20261208233000 +0000">
-		<title>(映)ユー・ガット・メール(吹)</title>
-		<desc>トム・ハンクスとメグ・ライアン共演のロマンティックコメディ。Ｅメールを通じた男女の恋の行方をユーモアたっぷりに描く。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch280" start="20261208233000 +0000" stop="20261209003000 +0000">
-		<title>スパイ大作戦［HD完全版］シーズン２　＃16(吹)【あさドラマ】</title>
-		<desc>実行不可能な指令を遂行するプロフェッショナルの活躍を描いた傑作スパイ・アクションのシーズン２。（全２５話）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
+	<programme channel="hikaritv-ch261" start="20261211010000 +0000" stop="20261211025000 +0000">
+		<title>赤い霊柩車５　華やかな誤算【片平なぎさ主演　２時間サスペンス】</title>
+		<desc>葬儀社女社長が難事件を解決していく人気シリーズ。出演：片平なぎさ　神田正輝　長谷川初範　大村崑(96年・120分)</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/261/261_261_NECO_202612_213.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch280" start="20261209003000 +0000" stop="20261209030000 +0000">
 		<title>(映)復讐するは我にあり</title>
@@ -4572,18 +4583,15 @@
 		<desc>ニコラス・ウィンディング・レフン監督のバイオレンスドラマ。恋人の妊娠で情緒不安定な男、恋愛に極端に臆病な男…仲間たちの物語が平行して描かれる。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch290" start="20261208223000 +0000" stop="20261208231500 +0000">
-		<title>華◆君子盟＃２３(字)【連日一挙】　▼ジン・ボーラン、ソン・ウェイロン</title>
-		<desc>官僚と書生。身分も性格も異なる二人の男性コンビが宮廷の都市で起こる難事件を解決！ブロマンス×ミステリー時代劇！！
-2023年　中国　44分　全29話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/290/290_290_202612_EG_004.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch280" start="20261210233000 +0000" stop="20261211003000 +0000">
+		<title>スパイ大作戦［HD完全版］シーズン２　＃18(吹)【あさドラマ】</title>
+		<desc>実行不可能な指令を遂行するプロフェッショナルの活躍を描いた傑作スパイ・アクションのシーズン２。（全２５話）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch290" start="20261208231500 +0000" stop="20261209004500 +0000">
-		<title>父　▼板東英二、太地喜和子／監督：木下惠介</title>
-		<desc>一般より映画化を前提に“父”をテーマとした作文を募集し、応募の中より深い感銘を受けた作文を木下惠介監督がシナリオ化しての映画化。
-1988年　75分
-☆予告編付</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/290/290_290_202612_EG_098.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch280" start="20261211003000 +0000" stop="20261211013000 +0000">
+		<title>(SS)ＧＣＨＱ：英国サイバー諜報局　シーズン２＃５(吹)【プレミアムドラマ】</title>
+		<desc>サイモン・ペッグ主演、英サイバー諜報員チームの活躍と現代のサイバー戦争の脅威を描くスパイサスペンスのシーズン２。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/280.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch290" start="20261209004500 +0000" stop="20261209023000 +0000">
 		<title>挽歌　▼秋吉久美子、仲代達矢、草笛光子</title>
@@ -4867,22 +4875,18 @@
 2023年　中国　34分　全29話</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/290/290_290_202612_EG_004.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch291" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>[終]さくら署の女たち #9</title>
-		<desc>高島礼子主演で、女だらけの刑事課が難事件に挑む新感覚刑事ドラマ。
-#9 謎の銃弾!!最終標的は刑事の母
-出演:高島礼子／とよた真帆　2007年 全9話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/291/291_291_TO0000018741_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch290" start="20261210231500 +0000" stop="20261211003000 +0000">
+		<title>伊豆の娘たち　▼河村黎吉、三浦光子、桑野通子</title>
+		<desc>終戦前の企画作品で、戦意高揚を促す映画でないと見なされたことで終戦後にも製作を続行し、松竹映画の戦後封切り第一作となった。
+1945年　73分　モノクロ</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/290/290_290_202612_EG_115.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch291" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>東映優勝　背番号100</title>
-		<desc>東映フライヤーズ（現北海道日本ハムファイターズ）の誕生から、日本一の栄冠を獲得するまでをニュースフィルムによってドラマチックに描く感動の記録映画。1962年　25分</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/291/291_291_TOT000000845_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch291" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>インフォメーション</title>
-		<desc>この時間はショッピング情報をお届けいたします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/291.jpg" />
+	<programme channel="hikaritv-ch290" start="20261211003000 +0000" stop="20261211014500 +0000">
+		<title>天狗倒し　▼尾上菊太郎、澤村國太郎、桑野通子</title>
+		<desc>英米を悪人に設定し、日本人の鞍馬天狗がこれを倒すという娯楽国策映画。
+桑野通子の妹役を演じるのは京マチ子で、これが映画デビュー作。
+1944年　68分　モノクロ</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/290/290_290_202612_EG_116.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch291" start="20261209000000 +0000" stop="20261209020000 +0000">
 		<title>[新]相棒 警視庁ふたりだけの特命係 #1</title>
@@ -5167,25 +5171,21 @@
 		<desc>徳川三代将軍家光が売れない役者を影武者に仕立て、身分を隠して諸国を旅し道中悪人を退治する痛快時代劇ドラマ。#12 大井川、決死の関所破り 出演：三田村邦彦／コロッケ</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/291/291_291_TO0000021640_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch292" start="20261208210000 +0000" stop="20261208230000 +0000">
-		<title>脊山麻理子 台北ロマンティカ-12 years later-</title>
-		<desc>＜麻理子さま再臨！これぞオトナの魅力！＞
-TV初 日本 2026年 108分
-出演：脊山麻理子</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_2612180.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch291" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>あなたが欲しい−I WANT YOU− #5</title>
+		<desc>渡辺謙主演のドラマ。
+#5 いくじなし！！ 
+出演：渡辺謙／片岡鶴太郎
+1989年　全10話</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/291/291_291_TO0000021689_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch292" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>パチスロキャノンボール season3 ＃4</title>
-		<desc>＜今、一番強い女性パチンカーは誰だ！？＞
-日本 2018年 55分
-出演：神谷玲子、東城りお、美原アキラ（五十音順）
-【実況】木村魚拓、マリブ鈴木</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_2612137.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch292" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>情報番組</title>
-		<desc>情報番組（PR）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_0000001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch291" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>あなたが欲しい−I WANT YOU− #6</title>
+		<desc>渡辺謙主演のドラマ。
+#6 結婚してくれる！ 
+出演：渡辺謙／片岡鶴太郎
+1989年　全10話</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/291/291_291_TO0000021689_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch292" start="20261209003000 +0000" stop="20261209013000 +0000">
 		<title>海賊王船長タック season.11 ＃19</title>
@@ -5503,16 +5503,18 @@ TV初 日本 2026年 130分
 出演：ウシオ、マリブ鈴木、岡野陽一</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_2612100.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch350" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>コードギアス 反逆のルルーシュ #3,4</title>
-		<desc>#3「偽りのクラスメイト」#4「その名はゼロ」超大国ブリタニア帝国に占領された日本＝エリア11を舞台に、ルルーシュの反逆の戦いが今始まる！制作:2006年/全25話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/350/350_350_350_NN10001686_0003.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch292" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>情報番組</title>
+		<desc>情報番組（PR）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_0000001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch350" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>プロゴルファー猿 デジタルリマスター版 #43-45</title>
-		<desc>#43〜45
-外見が猿そっくりの野生児「猿谷猿丸」は、 素人相手に日々賭けゴルフをする、自称「プロゴルファー」だ。＜全153話＞</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/350/350_350_350_NN10003160_0043.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch292" start="20261211003000 +0000" stop="20261211023000 +0000">
+		<title>沈黙の傭兵</title>
+		<desc>＜迫力の銃撃戦と爽快感抜群のアクション＞
+字幕 アメリカ 2005年 97分
+監督：ドン・Ｅ・ファンルロイ
+出演：スティーヴン・セガール、ジャクリーン・ロード</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/292/292_292_2612043.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch350" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>怪物くん デジタルリマスター版 第161〜164話</title>
@@ -5909,29 +5911,19 @@ TV初 日本 2026年 130分
 外見が猿そっくりの野生児「猿谷猿丸」は、 素人相手に日々賭けゴルフをする、自称「プロゴルファー」だ。＜全153話＞</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/350/350_350_350_NN10003160_0049.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch351" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>ふるさと再生　日本の昔ばなし #231</title>
-		<desc>第231話「目黒のさんま／河童徳利／舟を沈めた大鯉」
-こどもたちの未来のために、今こそ新たに伝えたい、私たち日本の昔ばなし!!</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11001233_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch350" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>怪物くん デジタルリマスター版 第169〜172話</title>
+		<desc>#169〜172
+ワガママで世間知らずな怪物ランドの王子、怪物太郎(怪物くん)。
+制作:1980年/全188話</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/350/350_350_350_NN10003158_0085.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch351" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>まんが日本昔ばなし #187</title>
-		<desc>第187話「貝吹き旦次/炭焼きのむこ入り」
-むかしむかし、あるところにーー 日本中の心をつないだ物語がありました。 1975年放送開始。語り継ぎたい“日本の心”</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11002141_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch351" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>パウ・パトロール(二) #285</title>
-		<desc>第285話「うちゅうのラブルトラブル！？／ロボドッグだいぼうそう」
-ケントと、７匹の子犬たちのチーム「パウ・パトロール」が、トラブルに立ち向かう！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11001567_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch351" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>それいけ！アンパンマン #1472</title>
-		<desc>第1472話「コキンちゃんとパン工場」
-アンパンマンは、どんな困難をも乗り越えて大活躍する正義のヒーローです。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11000203_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch350" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ハイキュー!! TO THE TOP #15,16</title>
+		<desc>#15「見つける」#16「失恋」
+全国大会本番に向け、日向、影山、そして烏野高校排球部の更なる挑戦が始まる！？
+制作:2020年/全25話</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/350/350_350_350_NN10002443_0015.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch351" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>子育てTV ハピクラ #254</title>
@@ -6238,32 +6230,29 @@ TV初 日本 2026年 130分
 むかしむかし、あるところにーー 日本中の心をつないだ物語がありました。 1975年放送開始。語り継ぎたい“日本の心”</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11002141_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch380" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>だぁ！だぁ！だぁ！ #43</title>
-		<desc>#43 両家そろって西遠寺
-【全78話】2000-2002年放送作品</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	<programme channel="hikaritv-ch351" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>パウ・パトロール(二) #287</title>
+		<desc>第287話「おヒゲきゅうしゅつだいさくせん！／どうぞうはどこ？」
+ケントと、７匹の子犬たちのチーム「パウ・パトロール」が、トラブルに立ち向かう！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11001567_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch380" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>ケロロ軍曹☆ #10</title>
-		<desc>＜スタッフ＞
-総監督：近藤信宏
-監督：佐野聡彦
-制作：BN Pictures</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	<programme channel="hikaritv-ch351" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>それいけ！アンパンマン #1474</title>
+		<desc>第1474話「なまいきナマコとねこの国／ＳＬマンとマゴマジョ」
+アンパンマンは、どんな困難をも乗り越えて大活躍する正義のヒーローです。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11000203_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch380" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>貸した魔力は【リボ払い】で強制徴収 #10</title>
-		<desc>＜スタッフ＞
-原作：飯島しんごう（漫画）／まさキチ（原作）、監督：球野たかひろ、シリーズ構成：森龍介</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	<programme channel="hikaritv-ch351" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>子育てTV ハピクラ #255</title>
+		<desc>第２５５回
+身近な題材をテーマに歌ったり踊ったり、お子さまの五感や想像力・創造力を育む番組。楽しいコーナーも満載！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11001230_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch380" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>#ゾンビさがしてます #09</title>
-		<desc>＜スタッフ＞
-原作：カツヲ 「#ゾンビさがしてます」（KADOKAWA刊）
-監督：宇根信也</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	<programme channel="hikaritv-ch351" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ぬらりひょんの孫 〜千年魔京〜 #19，20</title>
+		<desc>第18話「全部あずけろ」第19話「背中越しの絆」
+奴良リクオは、妖怪の総大将ぬらりひょんの血を四分の一継ぐ「ぬらりひょんの孫」！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/351/351_351_351_KS11002208_99999.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch380" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>どうも、好きな人に惚れ薬を依頼された魔女です。 #10</title>
@@ -6727,6 +6716,28 @@ TV初 日本 2026年 130分
 原作：三木なずな、漫画：荒木 宰（集英社/となりのヤングジャンプ『転生ゴブリンだけど質問ある？』）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
 	</programme>
+	<programme channel="hikaritv-ch380" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>魔法少女育成計画restart #10</title>
+		<desc>#10 子供達</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch380" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>ロメリア戦記 #10</title>
+		<desc>＜原作＞
+有山リョウ「ロメリア戦記〜魔王を倒した後も人類やばそうだから軍隊組織した〜」（小学館「ガガガブックス」刊）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch380" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>探偵はもう、死んでいる。Season2 #10</title>
+		<desc>#10 名探偵は二度誓う</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch380" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>佐々木とピーちゃんSeason2 #10</title>
+		<desc>＜スタッフ＞
+原作：ぶんころり『佐々木とピーちゃん』（KADOKAWA刊）、キャラクター原案：カントク、監督：伊部勇志</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/380.jpg" />
+	</programme>
 	<programme channel="hikaritv-ch452" start="20261208210000 +0000" stop="20261209010000 +0000">
 		<title>シカゴ・メッド 5 (字) #1-4</title>
 		<desc>【モーニングUSA：ハリウッドの人気ドラマを毎日放送！】シカゴ医療センターの救急部門で繰り広げられる、緊迫した医療の現場と奮闘する人々を描いた救命医療ドラマ。</desc>
@@ -6964,6 +6975,11 @@ TV初 日本 2026年 130分
 		<desc>【モーニングUSA：ハリウッドの人気ドラマを毎日放送！】シカゴ医療センターの救急部門で繰り広げられる、緊迫した医療の現場と奮闘する人々を描いた救命医療ドラマ。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/452/452_452_452_XX10001693_00009.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
+	<programme channel="hikaritv-ch452" start="20261211010000 +0000" stop="20261211041500 +0000">
+		<title>レックス〜ウィーン警察シェパード犬刑事〜 7 (字) #10-12</title>
+		<desc>【毎日ワンコ：勇敢なワンコの活躍をチェック！】オーストリア・ウィーンを舞台に、賢く勇敢な警察犬レックスが、相棒刑事とともに様々な難事件を解決！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/452/452_452_452_XX10001935_00010.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
 	<programme channel="hikaritv-ch455" start="20261208213000 +0000" stop="20261209020000 +0000">
 		<title>新・赤かぶ検事奮戦記 #15〜16</title>
 		<desc>【朝からサスペンス】
@@ -7163,25 +7179,6 @@ OBE(大英帝国勲章)の称号を持つ英国の名優ブレンダ・ブレシ
 		<desc>【朝からサスペンス】
 クラシック音楽と甘いものをこよなく愛する人情刑事が、鋭い推理で事件を解決する人気ドラマ。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/455/455_455_455_MY10000962_00001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch460" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>華◆私の完璧な結婚＃２７(字)【ノーカット】　▼チャオ・ルースー</title>
-		<desc>《アンコール》
-▼ウィリアム・チャン
-＃２７「解けゆく境界線」
-それぞれに秘密を抱えた夫婦がたどり着く先にあるものは…
-2024年　中国　57分　全32話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/460/460_460_202612_HD_003.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch460" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>韓◆お義母さんは私の嫁＃７０(字)【日本初放送】　▼キム・ヘリ</title>
-		<desc>【ノーカット】
-▼シム・イヨン
-＃７０「最後のプライド」
-まさかの立場逆転！？
-元・嫁姑が繰り広げる波乱万丈ホームコメディ！
-2015年　37分　全136話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/460/460_460_202612_HD_004.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch460" start="20261209000000 +0000" stop="20261209021500 +0000">
 		<title>金田一耕助シリーズ２９「水神村伝説殺人事件」　▼古谷一行、坂口良子</title>
@@ -7537,15 +7534,12 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 2015年　37分　全136話</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/460/460_460_202612_HD_004.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch461" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>[2K]斬り捨て御免！＜４Ｋデジタルリマスター版＞ #12</title>
-		<desc>「傷だらけの墓標」出演：中村吉右衛門／長門勇／伊吹剛　原作：島田一男　「御免！」の咆哮とともに敵を縦一文字に真っ向斬り！（1980年・全26話）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/461/461_461_461JD00000058.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch461" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>運命峠（主演：田村正和） #12</title>
-		<desc>「夜霧の江戸」出演：田村正和／大谷直子　原作：柴田錬三郎　佇まいだけで人々を魅了してしまう田村正和主演の人気シリーズ！（1974〜75年・全21話）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/461/461_461_461JD00005185.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch460" start="20261211000000 +0000" stop="20261211021500 +0000">
+		<title>芸者小春姐さん奮闘記２ 赤い折り鶴殺人事件　▼十朱幸代、櫻井淳子、石倉三郎</title>
+		<desc>≪サスペンス劇場≫
+建築デザインコンペの裏で起きた連続毒殺事件の謎に挑む！
+2006年　92分</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/460/460_460_202612_HD_054.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch461" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>新・座頭市Ⅲ #8</title>
@@ -7832,15 +7826,18 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>「春待つ大奥」出演：田村正和／大谷直子　原作：柴田錬三郎　佇まいだけで人々を魅了してしまう田村正和主演の人気シリーズ！（1974〜75年・全21話）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/461/461_461_461JD00005185.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch470" start="20261208220000 +0000" stop="20261208234000 +0000">
-		<title>十津川警部シリーズ「南紀白浜殺人ルート」</title>
-		<desc>東京・下町にある工場の経営者が殺害された。被害者は、大掛かりな詐欺事件の被害者の会の代表で、独自に事件の調査もしていた。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0093_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch461" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>新・座頭市Ⅲ #10</title>
+		<desc>「市の茶碗」出演：勝新太郎　ゲスト：いしだあゆみ　監督：太田昭和　原作：子母沢寛　『座頭市』のテレビシリーズ第4弾。（1979年・全26話）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/461/461_461_461JD00000254.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch470" start="20261208234000 +0000" stop="20261209000000 +0000">
-		<title>吉田類の酒場放浪記 #125「上大岡『鳥佳(とりよし)』」</title>
-		<desc>東京の下町を中心に“大人がひとりでぶらっと立ち寄れる”酒場を紹介する異色の立ち飲み紀行番組。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0041_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch461" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>暴れん坊将軍Ⅳ #1　◆松平健／長門勇</title>
+		<desc>第1回「いざ成敗！天下を狙う大泥棒」
+本編46分-1991年・ＴＶシリーズ・全70話-
+出演：松平健／北島三郎／横内正　他
+ゲスト：長門勇</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/461/461_461_461JD00004324.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch470" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>水戸黄門・第36部 #6 ◆里見浩太朗</title>
@@ -8083,10 +8080,20 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>渡瀬恒彦主演「十津川警部」シリーズ第28弾。雪舟の贋作が殺人事件を呼ぶ…。青山の古美術商殺人事件が、20年前に起こった盗難事件へと繋がっていく。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0096_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch471" start="20261208220000 +0000" stop="20261208234000 +0000">
-		<title>橋田壽賀子ドラマ「渡る世間は鬼ばかり」(第3シリーズ) #26</title>
-		<desc>橋田壽賀子脚本による国民的ホームドラマ第3シリーズ。嫁いだ5人の娘たちと父親を中心に、それぞれの家庭や周囲の人々の暮らしを描く。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/471/471_471_471_h0089_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch470" start="20261210234000 +0000" stop="20261211000000 +0000">
+		<title>吉田類の酒場放浪記 #128「茗荷谷『和来路』」</title>
+		<desc>東京の下町を中心に“大人がひとりでぶらっと立ち寄れる”酒場を紹介する異色の立ち飲み紀行番組。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0041_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch470" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>水戸黄門・第36部 #8 ◆里見浩太朗</title>
+		<desc>国民的時代劇「水戸黄門」の第36部。里見浩太朗らおなじみのメンバーが出演！さらに今シリーズからは松井天斗演じる“おけらの新助”が仲間として登場する。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0110_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch470" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ハンチョウ〜神南署安積班〜シリーズ4 #11</title>
+		<desc>今野敏原作・佐々木蔵之介主演「ハンチョウ」第4シリーズ。忍び寄る強敵の出現で安積班崩壊の危機！？共演は中村俊介、黒谷友香、塚地武雅ほか。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/470/470_470_470_h0020_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch471" start="20261208234000 +0000" stop="20261209012000 +0000">
 		<title>十津川警部シリーズ「豪華特急トワイライト殺人事件」</title>
@@ -8413,10 +8420,10 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>橋田壽賀子脚本による国民的ホームドラマ第3シリーズ。嫁いだ5人の娘たちと父親を中心に、それぞれの家庭や周囲の人々の暮らしを描く。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/471/471_471_471_h0089_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch552" start="20261208223500 +0000" stop="20261208235000 +0000">
-		<title>大王世宗　#38　[字]</title>
-		<desc>2008年　全86話</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/552/552_552_552_drtewan_16x9.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch471" start="20261210234000 +0000" stop="20261211012000 +0000">
+		<title>十津川警部シリーズ「松島・蔵王殺人事件」</title>
+		<desc>渡瀬恒彦主演「十津川警部」シリーズ第9弾。今回は松島・蔵王を舞台に、亀井刑事の初恋の人が連続殺人事件の鍵を握っていた…。出演は渡瀬恒彦ほか。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/471/471_471_471_h0117_2612.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch552" start="20261208235000 +0000" stop="20261209012000 +0000">
 		<title>天上の約束（原題）　#75、76　[字]</title>
@@ -8643,25 +8650,10 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>2008年　全86話</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/552/552_552_552_drtewan_16x9.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch553" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>お役立ち生活情報・アジアドラマチックTVからのお知らせ</title>
-		<desc>アジアドラマチックTVから皆さんにお得な情報をお知らせいたします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000251.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch553" start="20261208230000 +0000" stop="20261208234600 +0000">
-		<title>[韓]#78 狂気の愛&lt;字&gt;◆パク・ソニョン、コ・セウォン</title>
-		<desc>【韓国ドラマ】第78話(本編32分)&lt;字&gt;(全100話)　出演：パク・ソニョン、コ・セウォン他　制作：韓国　2013年</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000697.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch553" start="20261208234600 +0000" stop="20261209000000 +0000">
-		<title>お知らせ</title>
-		<desc>アジアドラマチックTVからのお知らせをお送りいたします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000251.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch553" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>お役立ち生活情報・アジアドラマチックTVからのお知らせ</title>
-		<desc>アジアドラマチックTVから皆さんにお得な情報をお知らせいたします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000251.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch552" start="20261210235000 +0000" stop="20261211012000 +0000">
+		<title>嫁は崖っぷちアイドル　#2　[字][再]</title>
+		<desc>崖っぷちアイドルが’嫁体験バラエティ’に挑戦！仮想夫婦が本当の夫婦になる？！ドタバタ　ラブコメディ！2015年　全12話</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/552/552_552_552_drmyonu_16x9.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch553" start="20261209003000 +0000" stop="20261209015200 +0000">
 		<title>[韓]#03 グッド・パートナー〜離婚のお悩み解決します〜&lt;字&gt;</title>
@@ -8978,16 +8970,20 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>【韓国ドラマ】第80話(本編32分)&lt;字&gt;(全100話)　出演：パク・ソニョン、コ・セウォン他　制作：韓国　2013年</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000697.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch554" start="20261208223000 +0000" stop="20261209000000 +0000">
-		<title>モンド麻雀プロリーグ26/27 第26回モンド杯 #14</title>
-		<desc>時代をリードする男性雀士12名が激突！若手最強雀士の座を懸けた対局シリーズ！！
-#14 準決勝 第2戦 予選4位、予選5位、予選8位、予選9位</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/554/554_554_MD0000254064_0014.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch553" start="20261210234600 +0000" stop="20261211000000 +0000">
+		<title>お知らせ</title>
+		<desc>アジアドラマチックTVからのお知らせをお送りいたします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000251.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch554" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>インフォメーション</title>
-		<desc>通販番組をお届けする３０分</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/554/554_554_MD0000250262_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch553" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>お役立ち生活情報・アジアドラマチックTVからのお知らせ</title>
+		<desc>アジアドラマチックTVから皆さんにお得な情報をお知らせいたします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000251.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch553" start="20261211003000 +0000" stop="20261211014700 +0000">
+		<title>[韓]#08 自白&lt;字&gt;◆ジュノ（2PM）、ユ・ジェミョン</title>
+		<desc>【韓国ドラマ】第8話(本編63分)&lt;字&gt;(全16話)　出演：イ・ジュノ他　制作：韓国 2019年</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/553/553_553_553000714.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch554" start="20261209003000 +0000" stop="20261209013000 +0000">
 		<title>夕刊フジ杯争奪 麻雀女流リーグ2017 #6</title>
@@ -9289,21 +9285,15 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>負けないための攻略伝授！パチスロで常勝するための方法論を徹底的に理論武装！期待値を追う立ち回りの神髄がここにある！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/554/554_554_MD0000060771_0520.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch555" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>それいけ!アンパンマン #1141『カレーパンマンとおかしの国』ほか</title>
-		<desc>カレーパンマンとおかしの国/めいけんチーズとバイオリンくん</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/555/555_555_NP0000004111.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch554" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>インフォメーション</title>
+		<desc>通販番組をお届けする３０分</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/554/554_554_MD0000250262_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch555" start="20261208230000 +0000" stop="20261209002000 +0000">
-		<title>神の雫 #1</title>
-		<desc>出演：亀梨和也、田辺誠一、仲里依紗　ほか
-地上波放送日：2009年1月13日〜3月10日</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/555/555_555_NP0000027303.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch555" start="20261209002000 +0000" stop="20261209005000 +0000">
-		<title>プラス!ショッピング</title>
-		<desc>毎日の暮らしに「プラス!」な情報を。ショッピング番組。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/555.jpg" />
+	<programme channel="hikaritv-ch554" start="20261211003000 +0000" stop="20261211013000 +0000">
+		<title>夕刊フジ杯争奪 麻雀女流リーグ2017 #8</title>
+		<desc>「夕刊フジ」が主催する女流雀士によるタイトル戦。チーム戦と個人戦があり、個人戦の優勝者は「女流モンドチャレンジマッチ」の出場権を得ることができる。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/554/554_554_MD0000242481_0008.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch555" start="20261209005000 +0000" stop="20261209010000 +0000">
 		<title>日テレ Drama Soundtrack vol.1</title>
@@ -9638,17 +9628,17 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 地上波放送日：2009年1月13日〜3月10日</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/555/555_555_NP0000027303.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch556" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>藤子・Ｆ・不二雄ワールド「ドラえもん」 #8</title>
-		<desc>#8「入れかえロープ物語／まんが家ジャイ子」
-子どもから大人まで幅広く愛され続けている国民的アニメ！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/556.jpg" />
+	<programme channel="hikaritv-ch555" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>事件記者 チャボ！ #6</title>
+		<desc>出演：水谷豊、伊藤蘭、藤岡琢也、渡辺篤史、有川博、賀原夏子、木ノ葉のこ、伊佐山ひろ子 ほか
+地上波放送日：1983年11月5日〜1984年5月5日</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/555/555_555_NP0000026608.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch556" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>科捜研の女（1999） #2</title>
-		<desc>第2話「謎の窒息死！セクハラ美人ＯＬに潜む殺意」科学捜査研究所・略称「科捜研」。そこで働く女性科学捜査官の活躍を描く。
-放送日：1999年10月28日　＜全9話＞</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/556.jpg" />
+	<programme channel="hikaritv-ch555" start="20261211010000 +0000" stop="20261211024000 +0000">
+		<title>【日テレ青春ドラマアワー】俺たちの旅〜二十年目の選択〜</title>
+		<desc>出演：中村雅俊、秋野太作、田中健　ほか
+地上波放送日：1995年9月1日</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/555/555_555_NP00000263471.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch556" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>相棒 season6 #9「編集された殺人」</title>
@@ -10006,12 +9996,18 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 放送日：1999年11月11日　＜全9話＞</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/556.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch557" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>DOCTORS 最強の名医 #7</title>
-		<desc>第7話「余命1年…外科医が癌に倒れる」
-沢村一樹、高嶋政伸、比嘉愛未、伊藤蘭、野際陽子 ほか
-＜全8話＞</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/557.jpg" />
+	<programme channel="hikaritv-ch556" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>相棒 season6 #11「ついている女」</title>
+		<desc>第11話「ついている女」
+出演者：水谷豊、寺脇康文、鈴木砂羽、高樹沙耶、鈴木杏樹、MEGUMI ほか
+＜全19話／2007年＞</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/556.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch556" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ドクターX〜外科医・大門未知子〜（2013） #2▽米倉涼子主演の大ヒットドラマ！</title>
+		<desc>OPE.2「私なら切れます。死なせません。絶対に失敗しないので」（全9話／2013年）
+出演者：米倉涼子、藤木直人、内田有紀、岸部一徳、三田佳子、西田敏行 ほか</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/556.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch557" start="20261208230000 +0000" stop="20261209012000 +0000">
 		<title>フィギュアスケート GPシリーズ2026 第4戦アメリカ大会 女子フリー</title>
@@ -10319,17 +10315,6 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 全7話／2013年放送</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/557.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch558" start="20261208214000 +0000" stop="20261208230000 +0000">
-		<title>ドリフ大爆笑【連日】#163</title>
-		<desc>『#163　1994.9.20 OA』
-出演：ザ・ドリフターズ、ＣｏＣｏ、香田晋、佐伯伽耶、デーモン小暮</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/558/558_558_dorihudaibakusyou.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch558" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>生活お役立ち情報</title>
-		<desc>この時間は生活に役立つお得なテレビショッピングをお届けします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/558/558_558_seikatsu.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
 	<programme channel="hikaritv-ch558" start="20261208233000 +0000" stop="20261209012000 +0000">
 		<title>女タクシードライバーの事件日誌7　出演：余貴美子</title>
 		<desc>【出演】：余貴美子、村田雄浩、北村総一朗、ほっしゃん。（現・星田英利）、濱田マリ、甲本雅裕、笹野高史、佐藤二朗、高橋和也、冨樫真</desc>
@@ -10541,25 +10526,10 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>この時間は生活に役立つお得なテレビショッピングをお届けします。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/558/558_558_seikatsu.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch559" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>すみっこオカルト研究所　ファイル９ #4</title>
-		<desc>「オカルトええやん〜！」ハリウッドザコシショウと角由紀子がタッグを組んでスゴ腕記者がタレこむ怪しいネタをもとに議論を交わすオカルトーク番組の第九弾！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_GYSUM904_1.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch559" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>【終】美女たちの密談 モテるの法則Ｘ season４ #6／MC：小峠英二</title>
-		<desc>イケてる女性たちの男遍歴シーズン４…赤裸々な密談でモテる男への秘訣が明らかに！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_GYBI0406_1.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch559" start="20261209000000 +0000" stop="20261209001500 +0000">
-		<title>インフォメーション</title>
-		<desc>番組からのお知らせ</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/559.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch559" start="20261209001500 +0000" stop="20261209005500 +0000">
-		<title>【韓】夫婦の世界 一挙放送 #15</title>
-		<desc>たった１本の髪の毛からすべての幸せが崩れ落ちていく。完璧だった夫婦に何が起こったのか？真実を知った妻の壮絶な復讐劇の幕が開く！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_fufunosekai_key_350.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch558" start="20261210233000 +0000" stop="20261211012000 +0000">
+		<title>湯けむりドクター 華岡万里子の温泉事件簿２〜山姥の唄〜</title>
+		<desc>出演：かたせ梨乃、藤真利子、三林京子、寺門ジモン、渡辺哲、西川忠志、山崎銀之丞、石井愃一、宇津宮雅代　ほか</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/558/558_558_yukemuridr2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch559" start="20261209005500 +0000" stop="20261209013500 +0000">
 		<title>【韓】夫婦の世界 一挙放送 #16</title>
@@ -10831,22 +10801,20 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 		<desc>「ＵＳＡ　チアリーディング＆ダンス学生選手権大会／ＵＳＡ　オールスター　チャレンジコンペティション２０２６　ウエスト」の模様を独占放送！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_GYUCDW26_main.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch560" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>パチンコLAB 〜14th season〜　#7</title>
-		<desc>出玉にこだわらない新しい楽しみ方を追求する新感覚パチンコバラエティ！
-＜出演＞木村魚拓　青山りょう　ロギー</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_B609800.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch559" start="20261211000000 +0000" stop="20261211001500 +0000">
+		<title>インフォメーション</title>
+		<desc>番組からのお知らせ</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/559.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch560" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>パチンコLAB 〜14th season〜　#8</title>
-		<desc>出玉にこだわらない新しい楽しみ方を追求する新感覚パチンコバラエティ！
-＜出演＞木村魚拓　青山りょう　ロギー</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_B609800.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch559" start="20261211001500 +0000" stop="20261211005500 +0000">
+		<title>【韓】夫婦の世界 一挙放送 #19</title>
+		<desc>たった１本の髪の毛からすべての幸せが崩れ落ちていく。完璧だった夫婦に何が起こったのか？真実を知った妻の壮絶な復讐劇の幕が開く！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_fufunosekai_key_350.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch560" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>パチスロ（旅） #535</title>
-		<desc>＜出演＞櫻井誠（Dragon Ash／ATOM ON SPHEREドラマー）、射駒タケシ（パチスロ必勝本／パチスロ7ライター）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_7707300.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch559" start="20261211005500 +0000" stop="20261211013500 +0000">
+		<title>【韓】夫婦の世界 一挙放送 #20</title>
+		<desc>たった１本の髪の毛からすべての幸せが崩れ落ちていく。完璧だった夫婦に何が起こったのか？真実を知った妻の壮絶な復讐劇の幕が開く！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/559/559_559_fufunosekai_key_350.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch560" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>パチスロ（旅） #536</title>
@@ -11207,17 +11175,23 @@ KBS京都制作。「水」を通して、京の文化を紹介していきま�
 ＜出演＞木村魚拓　青山りょう　ロギー</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_B802700.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch561" start="20261208224500 +0000" stop="20261208232000 +0000">
-		<title>韓国ドラマ「スキャンダル 〜白雪姫の逆襲〜」#83　【日本語字幕版】</title>
-		<desc>第83話「私の恋人」　＜出演＞ハン・チェヨン　ハン・ボルム　チェ・ウン　キム・ギュソン　イ・ビョンジュン　ほか
-（全102話）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/561/561_561_B902500.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch560" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>パチスロ（旅） #539</title>
+		<desc>＜出演＞櫻井誠（Dragon Ash／ATOM ON SPHEREドラマー）、射駒タケシ（パチスロ必勝本／パチスロ7ライター）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_7707300.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch561" start="20261208232000 +0000" stop="20261208235500 +0000">
-		<title>韓国ドラマ「スキャンダル 〜白雪姫の逆襲〜」#84　【日本語字幕版】</title>
-		<desc>第84話「新たな事実」　＜出演＞ハン・チェヨン　ハン・ボルム　チェ・ウン　キム・ギュソン　イ・ビョンジュン　ほか
-（全102話）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/561/561_561_B902500.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch560" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>パチスロ（旅） #540</title>
+		<desc>＜出演＞櫻井誠（Dragon Ash／ATOM ON SPHEREドラマー）、射駒タケシ（パチスロ必勝本／パチスロ7ライター）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_7707300.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch560" start="20261211010000 +0000" stop="20261211021500 +0000">
+		<title>有吉くんの正直さんぽ　#335「大井町」</title>
+		<desc>「大井町」
+＜ゲスト＞大久保佳代子　錦鯉
+（地上波放送日　2025年7月26日）
+▽CS放送のみの特典映像あり</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/560/560_560_7681800.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch561" start="20261208235500 +0000" stop="20261209011000 +0000">
 		<title>韓国ドラマ「王になった男」#11　【日本語字幕版】　（全16話）</title>
@@ -11623,13 +11597,16 @@ https://otn.fujitv.co.jp</desc>
 （全102話）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/561/561_561_B902500.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch562" start="20261208210000 +0000" stop="20261208230500 +0000">
-		<title>第57回住友生命Vitalityレディス 東海クラシック　第1日</title>
-		<desc>第1日
-＜開催＞2026年9月18日（金）
-〜新南愛知カントリークラブ 美浜コース
-＜解説＞森口祐子　＜実況＞伊藤大悟</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/562/562_562_B886100.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch561" start="20261210232500 +0000" stop="20261211000000 +0000">
+		<title>韓国ドラマ「スキャンダル 〜白雪姫の逆襲〜」#90　【日本語字幕版】</title>
+		<desc>第90話「禊」　＜出演＞ハン・チェヨン　ハン・ボルム　チェ・ウン　キム・ギュソン　イ・ビョンジュン　ほか
+（全102話）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/561/561_561_B902500.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch561" start="20261211000000 +0000" stop="20261211011700 +0000">
+		<title>韓国ドラマ「王になった男」#13　【日本語字幕版】　（全16話）</title>
+		<desc>第13話「ハソンの反逆」　＜出演＞ヨ・ジング　イ・セヨン　キム・サンギョン　チョン・ヘヨン　チャン・グァン　クォン・ヘヒョ　ほか</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/561/561_561_B835700.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch562" start="20261208230500 +0000" stop="20261209010500 +0000">
 		<title>第57回住友生命Vitalityレディス 東海クラシック　第2日</title>
@@ -11888,19 +11865,11 @@ https://otn.fujitv.co.jp</desc>
 ＜実況＞竹下陽平</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/562/562_562_6211221.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch570" start="20261208220000 +0000" stop="20261208233000 +0000">
-		<title>チョン・ヒョンム計画2 #40</title>
-		<desc>チョン・ヒョンムと人気YouTuberのクァクチューブが、ゲストと共に街の美味しい食堂を巡るモッパンバラエティ！シーズン2！
-全48話*日本語字幕放送*</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/570.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch570" start="20261208233000 +0000" stop="20261209004500 +0000">
-		<title>なぜオ・スジェなのか #4</title>
-		<desc>あなたを守るためなら何も恐れない——
-ソ・ヒョンジン＆ファン・イニョプ主演！
-冷酷な弁護士×ロースクール学生の美しく切ない大人のラブロマンス！
-全16話*日本語…</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/570.jpg" />
+	<programme channel="hikaritv-ch562" start="20261210233000 +0000" stop="20261211011000 +0000">
+		<title>フジサンケイクラシック黄金伝説　#29「1992年 第20回大会」</title>
+		<desc>20th フジサンケイクラシック（1992年）「牧野裕が完全優勝！」
+▽フジサンケイクラシックの激闘の歴史をプレイバック！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/562/562_562_7653000.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch570" start="20261209004500 +0000" stop="20261209023000 +0000">
 		<title>シングル男のハッピーライフ #656▼ミンホ(SHINee)</title>
@@ -12127,18 +12096,20 @@ https://otn.fujitv.co.jp</desc>
 全48話*日本語字幕放送*</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/570.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch571" start="20261208213000 +0000" stop="20261208230000 +0000">
-		<title>ヘルスファーマー #9(終)</title>
-		<desc>ゲスト：イ・ジュン
-ベクホ出演！フィジカル自慢の男たちが農作業を手伝う肉体労働バラエティ！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/571.jpg" />
+	<programme channel="hikaritv-ch570" start="20261210233000 +0000" stop="20261211004500 +0000">
+		<title>なぜオ・スジェなのか #6</title>
+		<desc>あなたを守るためなら何も恐れない——
+ソ・ヒョンジン＆ファン・イニョプ主演！
+冷酷な弁護士×ロースクール学生の美しく切ない大人のラブロマンス！
+全16話*日本語…</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/570.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch571" start="20261208230000 +0000" stop="20261209003000 +0000">
-		<title>驚きの土曜日 #249</title>
-		<desc>ゲスト：キム・ミンギュ、コ・ボギョル、イ・ジャンウ
-韓国の市場で売られている絶品グルメをかけて音楽クイズに挑戦！
-※放送情報はMnet HPにてご確認ください</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/571/571_571_odorokinodoyobi.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch570" start="20261211004500 +0000" stop="20261211023000 +0000">
+		<title>ボールを蹴る彼ら〜レジェンド日韓戦 #1</title>
+		<desc>中田英寿、本田圭佑、柿谷曜一朗、パク・チソンら出演！
+サッカーを牽引した日韓のレジェンド選手たちが再び集結し、時を超えたドリームマッチが実現！
+全2話*字幕放送*</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/570.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch571" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>ALL!Light! &amp;TEAM 〜LUNE大作戦〜 #3</title>
@@ -12399,10 +12370,16 @@ THE BOYZのヨンフン出演！芸能人をその場で呼び夕飯を共にす
 ※放送情報はMnet HPにてご確認ください</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/571/571_571_odorokinodoyobi.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch650" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>ナウヒッツ！</title>
-		<desc>▼吉井和哉／go!go!vanillas／WANIMA／桑田佳祐／ゆず／RADWIMPS／秦 基博／緑黄色社会／ちゃんみな／AI／千葉雄喜／JOHN LEGEND， PHARRELL WILLIAMS 他</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/650/650_650_2021_regular_2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch571" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>ALL!Light! &amp;TEAM 〜LUNE大作戦〜 #5</title>
+		<desc>&amp;TEAMが”お手伝い”をしながら人々を”笑顔”にしていくMnet Japan完全オリジナルバラエティ！
+※放送情報はMnet HPにてご確認ください</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/571.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch571" start="20261211010000 +0000" stop="20261211030000 +0000">
+		<title>2025 MAMA AWARDS ベストパフォーマンス CHAPTER 2</title>
+		<desc>「2025 MAMA AWARDS」で披露された超豪華アーティストによるパフォーマンスステージをお届け！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/571.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch650" start="20261208230000 +0000" stop="20261209020000 +0000">
 		<title>コリアンヒッツランキング▼ATEEZ、TOMORROW X TOGETHER 他</title>
@@ -12549,16 +12526,6 @@ THE BOYZのヨンフン出演！芸能人をその場で呼び夕飯を共にす
 		<desc>いま一番カラオケで歌われている曲を知りたい？一緒に歌えるJ-POP人気カラオケソングを全曲歌詞入りでオンエア！
 (株)第一興商 通信カラオケDAM調べ</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/650/650_650_2024_regular_07.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch653" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>パパとママの青春ポップス</title>
-		<desc>パパ・ママ世代が青春時代に聞いていたちょっと懐かしい楽曲を歌詞入りでお届けします。当時の思い出が蘇る懐かしいプレイリストをお楽しみに。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/653.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch653" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>あのころドラマヒッツ! 1997＆1998年▼GLAY、Every Little Thing 他</title>
-		<desc>あのころ夢中になって見ていたドラマの主題歌をお届けするレギュラー番組！各年で人気を集めたドラマの主題歌をまとめて放送！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/653/653_653_anokorodramahits_00.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch653" start="20261208233000 +0000" stop="20261209040000 +0000">
 		<title>J-POP最強カウントダウン50【歌詞入り】▼INI、KAITO、≒JOY 他</title>
@@ -12764,10 +12731,10 @@ THE BOYZのヨンフン出演！芸能人をその場で呼び夕飯を共にす
 		<desc>韓国の地上波放送局SBSで放送中の音楽番組「SBS人気歌謡」2012年の放送から選りすぐりのエピソードを日本語字幕入りでオンエア！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/653.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch655" start="20261208220000 +0000" stop="20261209000000 +0000">
-		<title>USEN演歌ベスト20＃340</title>
-		<desc>有線放送「USEN」がリクエストデータやオンエア実績等を独自に集計した演歌・歌謡曲ランキングを毎週ミュージックビデオで紹介。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/655.jpg" />
+	<programme channel="hikaritv-ch653" start="20261210233000 +0000" stop="20261211043000 +0000">
+		<title>サキドリ冬うた特集【歌詞入り】一挙5時間！</title>
+		<desc>いよいよ訪れる冬本番を前に、ウィンターソングのヒット曲を一足早くお届け！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/653.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch655" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>新妻聖子、三山ひろし他「NHK歌謡コンサート＃211 ムードナイト・愛の面影」</title>
@@ -12973,13 +12940,15 @@ THE BOYZのヨンフン出演！芸能人をその場で呼び夕飯を共にす
 		<desc>オリコンによる演歌・歌謡曲ジャンルの週間シングルセールスランキングを紹介する音楽番組！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/655.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch746" start="20261208220000 +0000" stop="20261209003000 +0000">
-		<title>ラグビーパシフィックネーションズカップ 準決勝 日本×アメリカ(9/12)</title>
-		<desc>【2026年の日本代表戦を振り返り！】
-＜ラグビー アサヒスーパードライ パシフィックネーションズカップ 2026＞
-準決勝
-日本×アメリカ</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/746.jpg" />
+	<programme channel="hikaritv-ch655" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>くらしの情報</title>
+		<desc>この時間は、ショッピング情報をお送りしております。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/655.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch655" start="20261211003000 +0000" stop="20261211013000 +0000">
+		<title>石川さゆり、大泉逸郎他「NHK歌謡コンサート＃171 熱唱！心をつなぐ名曲選」</title>
+		<desc>今回のテーマは「熱唱！心をつなぐ名曲選」。「夫婦善哉」「君は心の妻だから」などの名曲を豪華出演者が披露します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/655.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch746" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>インタープロトシリーズ2026【ハイライト】Round.5-6 富士</title>
@@ -13203,11 +13172,6 @@ MC：松下雄一郎</desc>
 日本×フィジー</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/746/746_746_ripoD.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch747" start="20261208220000 +0000" stop="20261209003000 +0000">
-		<title>プロバスケ Bリーグ 2026-27 A東京×A千葉(12/7)</title>
-		<desc>「B.革新」を掲げ、新体制となる2026-27シーズンのBリーグ。制度変更でクラブ同士の実力は拮抗。新シーズンもBリーグから目が離せない！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/747/747_747_Bleague.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
 	<programme channel="hikaritv-ch747" start="20261209003000 +0000" stop="20261209030000 +0000">
 		<title>バレーボール大同生命SVリーグ2026-27 男子第7節 広島TH×サントリー(12/6)</title>
 		<desc>【男子 第7節 GAME2】
@@ -13413,10 +13377,10 @@ www.jsports.co.jp</desc>
 ●大学バスケ日本一決定戦インカレ男子全試合独占配信(12/5〜13)●</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/747/747_747_basketballA.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch748" start="20261208220000 +0000" stop="20261209000000 +0000">
-		<title>ラグビー関東大学対抗戦2026 帝京大学×立教大学</title>
-		<desc>対抗戦Aグループは帝京、明治、早稲田、筑波、慶応など関東の有力8校による対抗戦。大学ラグビーの中でも高い人気を誇る。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/748/748_748_rugbyKANTOUT.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch747" start="20261211003000 +0000" stop="20261211025000 +0000">
+		<title>SAIL GP 2026 第13戦 アブダビ【ハイライト】</title>
+		<desc>「海のF1」や「空飛ぶヨットレース」とも例えられ、海岸近くで行われるレースは迫力満点。世界各地の港を舞台に、スピード感溢れるレースと興奮を見逃すな！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/747/747_747_SAIL_GP2026CMS.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch748" start="20261209000000 +0000" stop="20261209040000 +0000">
 		<title>GTワールドチャレンジ・ヨーロッパ 2026 第10戦(最終戦)ポルティマオ</title>
@@ -13651,18 +13615,30 @@ www.jsports.co.jp</desc>
 		<desc>高円宮杯U-18プレミアリーグの注目試合のハイライトを中心に“超高校級”の選手たちが日本一を懸けて戦う大会の魅力をたっぷりと伝えます！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/748/748_748_Foot_bh.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch749" start="20261208210000 +0000" stop="20261208233000 +0000">
-		<title>バレーボール大同生命SVリーグ2026-27 男子第7節 広島TH×サントリー(12/6)</title>
-		<desc>【男子 第7節 GAME2】
-広島サンダーズ×サントリーサンバーズ大阪
-■J SPORTSオンデマンドは男女全試合配信</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/749/749_749_svleague.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch748" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>GTV SUPER GT トークバラエティ【特別編 GC Returns】第2戦</title>
+		<desc>グラチャン、略してGCは1970年代に富士スピードウェイで熱狂的に支持されたレースシリーズ。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/748/748_748_GTV2025_CMS.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch749" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>[解]J SPORTS HOOP!2026 学生バスケ情報番組 #11</title>
-		<desc>今回のJ SPORTS HOOPはインカレナビ！
-最後のインカレに挑む4年生。その覚悟に迫る。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/749/749_749_HOOP_bh.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch748" start="20261211000000 +0000" stop="20261211004500 +0000">
+		<title>まるっとバレーボール 〜大同生命SVリーグ情報番組〜#8</title>
+		<desc>SVリーグの情報をどこよりも詳しく伝えるバレーボール専門番組！
+コメンテーター：福澤達哉、大山加奈
+MC：松下雄一郎</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/748/748_748_MARU_Volleyball.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch748" start="20261211004500 +0000" stop="20261211005500 +0000">
+		<title>スーパーフォーミュラ2026【ダイジェスト】第11戦 鈴鹿サーキット</title>
+		<desc>【スーパーフォーミュラを10分のダイジェストでキャッチアップ！】
+開催日：2026年11月21日
+会場：鈴鹿サーキット，三重県鈴鹿市</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/748/748_748_formula.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch748" start="20261211005500 +0000" stop="20261211033000 +0000">
+		<title>[生]スーパーフォーミュラ2026 公式・ルーキーテスト 鈴鹿【セッション5】</title>
+		<desc>イコールコンディションで争われる世界最高峰のヒューマン・モータースポーツ。
+国内外のトップドライバー達が“日本一速いドライバー”の座を懸けて戦う。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/748.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch749" start="20261209000000 +0000" stop="20261209020000 +0000">
 		<title>ラグビー関東大学対抗戦2026 早稲田大学×明治大学</title>
@@ -13790,25 +13766,18 @@ www.jsports.co.jp</desc>
 		<desc>バドミントンS/Jリーグが開幕！2月の最終戦TOP4トーナメントまで、全国各地でリーグ戦を戦い団体日本一を目指します！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/749/749_749_SJ.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch750" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>Good Luck! #109</title>
-		<desc>出演:芹澤名人、三浦桃香、塩手莉彩、桜りん▽JGM霞丘ゴルフクラブ(茨城県)</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_389742.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch749" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>GTV SUPER GT トークバラエティ【特別編 GC Returns】第2戦</title>
+		<desc>【特別編 GC Returns】
+第2戦 筑波サーキット
+グラチャン、略してGCは1970年代に富士スピードウェイで熱狂的に支持されたレースシリーズ。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/749/749_749_GTV2025_CMS.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch750" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>インフォメーション</title>
-		<desc>生活に役立つお得な情報をお届けします</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_179905.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch750" start="20261208233000 +0000" stop="20261208234500 +0000">
-		<title>川崎漁業組合「家邊さんとイカ釣り」 #20</title>
-		<desc>プロ野球・ヤクルトスワローズなどで活躍した川崎憲次郎が、故郷・大分県佐伯市で釣竿片手に釣りの醍醐味を紹介！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_267225.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch750" start="20261208234500 +0000" stop="20261209000000 +0000">
-		<title>川崎漁業組合「船でブリ釣り」 #21</title>
-		<desc>プロ野球・ヤクルトスワローズなどで活躍した川崎憲次郎が、故郷・大分県佐伯市で釣竿片手に釣りの醍醐味を紹介！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_267225.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch749" start="20261211003000 +0000" stop="20261211023000 +0000">
+		<title>スキージャンプFIS W杯26/27【男子LH】ヴィスワ(12/6)</title>
+		<desc>五輪、世界選手権と並び重要な大会に位置付けられるFIS ワールドカップ。JAPAN TEAM
+の活躍に注目！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/749/749_749_FIS.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch750" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>よしもと新喜劇「息子のフリは、めっちゃ不利」#1772</title>
@@ -14012,11 +13981,25 @@ https://www.gaora.co.jp/</desc>
 		<desc>生活に役立つお得な情報をお届けします</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_179905.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch751" start="20261208224500 +0000" stop="20261208230000 +0000">
-		<title>ゴルフギアQ</title>
-		<desc>年間試打本数2000本以上、ゴルフ誌で活躍のクラブフィッター鹿又芳典がドライバーからウェッジまで、クラフトマンシップ溢れる
-ギアを紹介▽出演:鹿又芳典、やのぱん</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/751/751_751_202612_64.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch750" start="20261210233000 +0000" stop="20261210234500 +0000">
+		<title>川崎漁業組合「船でメバル釣り」 #24</title>
+		<desc>プロ野球・ヤクルトスワローズなどで活躍した川崎憲次郎が、故郷・大分県佐伯市で釣竿片手に釣りの醍醐味を紹介！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_267225.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch750" start="20261210234500 +0000" stop="20261211000000 +0000">
+		<title>川崎漁業組合「34アジング大会」 #25</title>
+		<desc>プロ野球・ヤクルトスワローズなどで活躍した川崎憲次郎が、故郷・大分県佐伯市で釣竿片手に釣りの醍醐味を紹介！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_267225.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch750" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>かまいたちの知らんけど「かまいたち、藤崎マーケット」#182</title>
+		<desc>MBS放送:2025/6/7▽昔のテレビでやっていたこと今やってもおもろい、知らんけど▽出演:かまいたち、藤崎マーケット</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_342830.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch750" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>インフォメーション</title>
+		<desc>生活に役立つお得な情報をお届けします</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/750/750_750_179905.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch751" start="20261208230000 +0000" stop="20261209010000 +0000">
 		<title>[生]2026 JLPGA新人戦 加賀電子カップ 第1日 PART1</title>
@@ -14319,6 +14302,11 @@ https://www.gaora.co.jp/</desc>
 		<desc>生中継　解説：米山みどりプロ/実況：山下剛（ＡＢＣテレビアナウンサー）/リポーター：小西綾子(2026/12/11 グレートアイランド倶楽部・千葉県)</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/751/751_751_202612_14.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
+	<programme channel="hikaritv-ch751" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>インフォメーション</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/751/751_751_202612_79.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
 	<programme channel="hikaritv-ch752" start="20261208223000 +0000" stop="20261209023000 +0000">
 		<title>[初]NFL on 日テレジータス2026-27 WEEK13(1)編集版 チーフス@ラムズ</title>
 		<desc>2026年12月4日開催
@@ -14467,15 +14455,18 @@ https://www.gaora.co.jp/</desc>
 セ・リーグ首位攻防第1戦　田淵幸一 逆転満塁HRで阪神先勝　ほか</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/752/752_752_202612_G_001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch753" start="20261208213000 +0000" stop="20261209000000 +0000">
-		<title>若手ゴルファー大会！マイナビ ネクストヒロインゴルフツアー2024 第6戦 前編</title>
-		<desc>プロテスト合格を目指す、将来有望な若手女子ゴルファーたちの熱き戦い！各大会の模様を2時間半に前編と後編に凝縮してお届け。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/753/753_753_mynavi2024_6.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch752" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>オードリーのNFL倶楽部 13[再]</title>
+		<desc>オードリー(若林正恭　春日俊彰)　高橋優菜　弘竜太郎
+▽大人気オードリーがこの番組だけのハイテンション。NFLの魅力満載の30分！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/752/752_752_202612_G_006.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch753" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>ホッとな☆お買い物情報</title>
-		<desc />
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/753/753_753_shop.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch752" start="20261211010000 +0000" stop="20261211053000 +0000">
+		<title>[生]NFL on 日テレジータス2026-27 WEEK14(1) バイキングス@ペイトリオッツ</title>
+		<desc>〜生中継
+解説：森清之
+実況：ラルフ鈴木</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/752/752_752_202612_G_002.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch753" start="20261209003000 +0000" stop="20261209030000 +0000">
 		<title>マイナビ ネクストヒロインゴルフツアー2025 第9戦 前編</title>
@@ -14624,23 +14615,15 @@ https://www.gaora.co.jp/</desc>
 		<desc>プロテスト合格を目指す、将来有望な若手女子ゴルファーたちの熱き戦い！各大会の模様を2時間半に前編と後編に凝縮してお届け。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/753/753_753_mynavi2024_7.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch754" start="20261208203000 +0000" stop="20261208233000 +0000">
-		<title>2020-21 ＱＢＥシュートアウト 最終日（優勝：Ｈ.イングリッシュ／Ｍ.クーチャー）</title>
-		<desc>男女混合ダブルス競技に生まれ変わったツアー外大会が開幕間近！今大会の前に過去の激闘を振り返ろう。（優勝：ハリス・イングリッシュ／マット・クーチャー）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612252.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch753" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>ホッとな☆お買い物情報</title>
+		<desc />
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/753/753_753_shop.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch754" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>インフォメーション</title>
-		<desc>＝＝＝＝＝◆インフォメーション◆＝＝＝＝
-話題のクラブやグッズをご紹介。
-気に入った商品を即購入することができる！
-ショッピング番組。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612185.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch754" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>プレメンレッスン！Season5 森山錬メソッド ＃１＆２</title>
-		<desc>悩めるゴルファーや向上したいゴルファーへ、コースで直接役に立つ、より実践的なレッスンをお届けします。今回は、SNSでのレッスン動画も人気の森山錬のメソッドを紹介。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612206.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch753" start="20261211003000 +0000" stop="20261211030000 +0000">
+		<title>マイナビ ネクストヒロインゴルフツアー2026 第13戦 後編</title>
+		<desc>日本のみならず世界での活躍を夢見る将来有望な若手女子ゴルファーたちの熱き戦い！第13戦　CREATION DREAM CUPの模様をお届け。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/753/753_753_heroine_logo.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch754" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>プレメンレッスン！Season5 森山錬メソッド ＃３＆４</title>
@@ -15002,20 +14985,31 @@ https://www.gaora.co.jp/</desc>
 		<desc>PGAツアーとLPGAツアーの選手がペアを組み、全16組の混合ダブルスが熱戦を繰り広げる。（優勝：パティ・タバタナキット&amp;ジェイク・ナップ）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612007.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch775" start="20261208223000 +0000" stop="20261209000000 +0000">
-		<title>競馬レース中継番組のご案内</title>
-		<desc>このチャンネルで放送する実況中継をご案内します。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_logo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch754" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>インフォメーション</title>
+		<desc>＝＝＝＝＝◆インフォメーション◆＝＝＝＝
+話題のクラブやグッズをご紹介。
+気に入った商品を即購入することができる！
+ショッピング番組。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612185.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch775" start="20261209000000 +0000" stop="20261209001000 +0000">
-		<title>そのだ競馬展望番組</title>
-		<desc>そのだ競馬、本日のレース展望をお送りします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_hyogo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch754" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>プレメンレッスン！Season5 伊東大祐メソッド ＃１＆２</title>
+		<desc>悩めるゴルファーや向上したいゴルファーへ、コースで直接役に立つ、より実践的なレッスンをお届けします。今回は伊東大祐のレッスンをお届けする。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612199.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch775" start="20261209001000 +0000" stop="20261209002300 +0000">
-		<title>ホッカイドウ競馬2歳戦レビュー2026　#7</title>
-		<desc>ホッカイドウ競馬の2歳馬レースを振り返り、未来の注目馬を発掘していく番組です。解説は競馬評論家の古谷剛彦さんをお迎えします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_hokkaido_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch754" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>プレメンレッスン！Season5 伊東大祐メソッド ＃３＆４</title>
+		<desc>悩めるゴルファーや向上したいゴルファーへ、コースで直接役に立つ、より実践的なレッスンをお届けします。今回は伊東大祐のレッスンをお届けする。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612200.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch754" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>インフォメーション</title>
+		<desc>＝＝＝＝＝◆インフォメーション◆＝＝＝＝
+話題のクラブやグッズをご紹介。
+気に入った商品を即購入することができる！
+ショッピング番組。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/754/754_754_2612185.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch775" start="20261209002300 +0000" stop="20261209010000 +0000">
 		<title>競馬レース中継番組のご案内</title>
@@ -15197,20 +15191,35 @@ https://www.gaora.co.jp/</desc>
 		<desc>前日に行われたそのだ競馬のレースダイジェストをお送りします。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_hyogo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch776" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>尼崎 ヴィーナスシリーズ　レースダイジェスト</title>
-		<desc>「ヴィーナスシリーズ第１９戦　尼崎プリンセスカップ」レースダイジェストをお送りします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch775" start="20261210233000 +0000" stop="20261210234300 +0000">
+		<title>ホッカイドウ競馬2歳戦レビュー2026　#7</title>
+		<desc>ホッカイドウ競馬の2歳馬レースを振り返り、未来の注目馬を発掘していく番組です。解説は競馬評論家の古谷剛彦さんをお迎えします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_hokkaido_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch776" start="20261208230000 +0000" stop="20261208230500 +0000">
-		<title>まち景　尼崎篇5分</title>
-		<desc>ボートレース場のある街（まち）の風景を、史跡や名跡を織り交ぜてお届けするミニ旅番組。あなたも行ってみませんか？（５分版）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch775" start="20261210234300 +0000" stop="20261211000000 +0000">
+		<title>競馬レース中継番組のご案内</title>
+		<desc>このチャンネルで放送する実況中継をご案内します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_logo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch776" start="20261208230500 +0000" stop="20261208231000 +0000">
-		<title>JLC１２月前半のおすすめ</title>
-		<desc>SG、PGⅠなどの注目レースはもちろん人気の女子戦など、見逃せないレースライブの放送スケジュールをお知らせ！ドキュメンタリーやバラエティ番組情報もお伝えします！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch775" start="20261211000000 +0000" stop="20261211001000 +0000">
+		<title>そのだ競馬展望番組</title>
+		<desc>そのだ競馬、本日のレース展望をお送りします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_hyogo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch775" start="20261211001000 +0000" stop="20261211003000 +0000">
+		<title>競馬レース中継番組のご案内</title>
+		<desc>このチャンネルで放送する実況中継をご案内します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_logo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch775" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>情報番組</title>
+		<desc>快適で健やかな暮らしに役立つ品々の通信販売のご案内。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/775.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch775" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>競馬レース中継番組のご案内</title>
+		<desc>このチャンネルで放送する実況中継をご案内します。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/775/775_775_775_logo_01.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch776" start="20261208231000 +0000" stop="20261209050000 +0000">
 		<title>三国 一般「福井新聞社杯第３０回三国ボートレース大賞」</title>
@@ -15487,12 +15496,15 @@ https://www.gaora.co.jp/</desc>
 		<desc>ボートレース場のある街（まち）の風景を、史跡や名跡を織り交ぜてお届けするミニ旅番組。あなたも行ってみませんか？（５分版）</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch761" start="20261208210000 +0000" stop="20261208230000 +0000">
-		<title>FREEDOMS 2024.12.25後楽園ホール</title>
-		<desc>FREEDOMS
-「葛西純プロデュース興行 Blood X'mas 2024」
-2024.12.25 後楽園ホール</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/761.jpg" />
+	<programme channel="hikaritv-ch776" start="20261210230500 +0000" stop="20261210231000 +0000">
+		<title>JLC１２月後半のおすすめ</title>
+		<desc>SG、PGⅠなどの注目レースはもちろん人気の女子戦など、見逃せないレースライブの放送スケジュールをお知らせ！ドキュメンタリーやバラエティ番組情報もお伝えします！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch776" start="20261210231000 +0000" stop="20261211050000 +0000">
+		<title>からつ 一般「さとふる杯」</title>
+		<desc>「モーニング2日目」レース中継をお送りします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/776/776_776_ch776_JLC.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch761" start="20261208230000 +0000" stop="20261209010000 +0000">
 		<title>東京女子プロレス 2023.12.1後楽園ホール</title>
@@ -15715,15 +15727,18 @@ https://www.gaora.co.jp/</desc>
 		<desc>増刊！バトル☆メン #19</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/761.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch766" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>ザ・リード</title>
-		<desc>CNNワシントン首席特派員、ジェイク・タッパーが、政治、経済、国際などオールラウンドにニュースをお伝えします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/766/766_766_The_Lead9.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch761" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>増刊！バトル☆メン #20</title>
+		<desc>増刊！バトル☆メン #20</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/761.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch766" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>ザ・リード</title>
-		<desc>CNNワシントン首席特派員、ジェイク・タッパーが、政治、経済、国際などオールラウンドにニュースをお伝えします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/766/766_766_TheLead_JakeTapper_2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch761" start="20261211000000 +0000" stop="20261211030000 +0000">
+		<title>全日本プロレス 2023.12.31 国立代々木競技場 第二体育館＜3時間版＞</title>
+		<desc>全日本プロレス
+「#ajpwMANIAx 2023」
+2023.12.31 国立代々木競技場 第二体育館＜3時間版＞
+</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/761.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch766" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>(二)エリン・バーネット・アウトフロント</title>
@@ -15985,20 +16000,15 @@ https://www.gaora.co.jp/</desc>
 		<desc>CNNワシントン首席特派員、ジェイク・タッパーが、政治、経済、国際などオールラウンドにニュースをお伝えします。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/766/766_766_TheLead_JakeTapper_2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch770" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>がんばる！畜産！8 #15</title>
-		<desc>「なるほど！畜産現場　「全日本大学対抗ミートジャッジング競技会」」</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
+	<programme channel="hikaritv-ch766" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>(二)エリン・バーネット・アウトフロント</title>
+		<desc>エリン・バーネットが鋭い取材力と経済の詳しい知識を生かしてキャスターを務めます。最新ニュースに加え、キー・パーソンへのインタビューなど、多彩な内容でお送りします</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/766/766_766_EBOF_KA_2023_H_V2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch770" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>がんばる！畜産！7 #15</title>
-		<desc>「畜産トレンド発見！令和５年度全国優良畜産経営管理技術発表会」</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch770" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>がんばる！畜産！6 #15</title>
-		<desc>「畜産トレンド発見！安定的飼料生産・耕畜連携で地域の畜産を守る」</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
+	<programme channel="hikaritv-ch766" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>(二)アンダーソン・クーパー360°</title>
+		<desc>米国の最新トピックを全方向(360゜)で一望。司会はアンダーソン・クーパー。政治・経済からポップカルチャーまでリアル・アメリカを体験できます。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/766/766_766_AndersonCooper360_12.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch770" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>ＧＣＨ傑作選（しょこたんの馬図鑑〜ゴールドシップ〜（前編）） #105</title>
@@ -16290,6 +16300,21 @@ https://www.gaora.co.jp/</desc>
 		<desc>「畜産トレンド発見！天皇杯受賞等から見る畜産優良経営」</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
 	</programme>
+	<programme channel="hikaritv-ch770" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>がんばる！畜産！6 #17</title>
+		<desc>「なるほど！畜産現場　総集編　国際養鶏養豚総合展2022」</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch770" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>ＧＣＨ傑作選（しょこたんの馬図鑑〜ゴールドシップ〜（前編）） #105</title>
+		<desc>「しょこたんの馬図鑑〜ゴールドシップ〜前編」</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch770" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>新・馬学講座ホースアカデミー #117</title>
+		<desc>「馬のビタミン栄養」</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/770.jpg" />
+	</programme>
 	<programme channel="hikaritv-ch771" start="20261208150000 +0000" stop="20261209150000 +0000">
 		<title>放送休止</title>
 		<desc />
@@ -16304,37 +16329,6 @@ https://www.gaora.co.jp/</desc>
 		<title>放送休止</title>
 		<desc />
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/771.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261208190000 +0000" stop="20261208230000 +0000">
-		<title>放送休止</title>
-		<desc>放送休止</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>12/9前夜版SPEED展望</title>
-		<desc>翌日放送する日中の開催を中心に、毎晩レース展望をお送りします。
-解説者や専門紙記者の推奨レース等、翌日の車券攻略に役立つ情報が盛り沢山です。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261208233000 +0000" stop="20261208235000 +0000">
-		<title>宇都宮 F1 第1日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261208235000 +0000" stop="20261209001000 +0000">
-		<title>小倉 F1 第2日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261209001000 +0000" stop="20261209003000 +0000">
-		<title>松阪 F2 第1日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch772" start="20261209003000 +0000" stop="20261209004500 +0000">
-		<title>奈良 F2 第3日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch772" start="20261209004500 +0000" stop="20261209010000 +0000">
 		<title>岐阜 F2 第3日レースダイジェスト</title>
@@ -16569,35 +16563,31 @@ https://www.gaora.co.jp/</desc>
 解説者や専門紙記者の推奨レース等、翌日の車券攻略に役立つ情報が盛り沢山です。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch773" start="20261208190000 +0000" stop="20261208230000 +0000">
-		<title>放送休止</title>
-		<desc>放送休止</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	<programme channel="hikaritv-ch772" start="20261210233000 +0000" stop="20261210234500 +0000">
+		<title>12/11前夜版SPEED展望</title>
+		<desc>翌日放送する日中の開催を中心に、毎晩レース展望をお送りします。
+解説者や専門紙記者の推奨レース等、翌日の車券攻略に役立つ情報が盛り沢山です。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch773" start="20261208230000 +0000" stop="20261208232000 +0000">
-		<title>宇都宮 F1 第1日レースダイジェスト</title>
+	<programme channel="hikaritv-ch772" start="20261210234500 +0000" stop="20261211001500 +0000">
+		<title>佐世保 G3 第1日レースダイジェスト</title>
 		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch773" start="20261208232000 +0000" stop="20261208234000 +0000">
-		<title>小倉 F1 第2日レースダイジェスト</title>
+	<programme channel="hikaritv-ch772" start="20261211001500 +0000" stop="20261211003500 +0000">
+		<title>宇都宮 F1 第3日レースダイジェスト</title>
 		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch773" start="20261208234000 +0000" stop="20261209000000 +0000">
-		<title>松阪 F2 第1日レースダイジェスト</title>
+	<programme channel="hikaritv-ch772" start="20261211003500 +0000" stop="20261211010000 +0000">
+		<title>名古屋 F2 第1日レースダイジェスト</title>
 		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch773" start="20261209000000 +0000" stop="20261209001500 +0000">
-		<title>奈良 F2 第3日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch773" start="20261209001500 +0000" stop="20261209003000 +0000">
-		<title>岐阜 F2 第3日レースダイジェスト</title>
-		<desc>放映レースのダイジェスト</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	<programme channel="hikaritv-ch772" start="20261211010000 +0000" stop="20261211075000 +0000">
+		<title>佐世保 G3 第2日</title>
+		<desc>ケイリンライブ</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/772.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch773" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>宇都宮 F1 第1日レースダイジェスト</title>
@@ -16870,6 +16860,31 @@ https://www.gaora.co.jp/</desc>
 		<desc>放映レースのダイジェスト</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
 	</programme>
+	<programme channel="hikaritv-ch773" start="20261210233000 +0000" stop="20261210235000 +0000">
+		<title>宇都宮 F1 第3日レースダイジェスト</title>
+		<desc>放映レースのダイジェスト</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch773" start="20261210235000 +0000" stop="20261211001000 +0000">
+		<title>名古屋 F2 第1日レースダイジェスト</title>
+		<desc>放映レースのダイジェスト</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch773" start="20261211001000 +0000" stop="20261211003000 +0000">
+		<title>松戸 F1 第1日レースダイジェスト</title>
+		<desc>放映レースのダイジェスト</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch773" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>松阪 F2 第3日レースダイジェスト</title>
+		<desc>放映レースのダイジェスト</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch773" start="20261211010000 +0000" stop="20261211080000 +0000">
+		<title>名古屋 F2 第2日</title>
+		<desc>ケイリンライブ</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/773.jpg" />
+	</programme>
 	<programme channel="hikaritv-ch774" start="20261208190000 +0000" stop="20261209051000 +0000">
 		<title>放送休止</title>
 		<desc>放送休止</desc>
@@ -16904,12 +16919,6 @@ https://www.gaora.co.jp/</desc>
 		<title>放送休止</title>
 		<desc>放送休止</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/774/774_774_ch774_nankan.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch812" start="20261208210000 +0000" stop="20261208230000 +0000">
-		<title>古代の宇宙人S7 #87&amp;#88(二)</title>
-		<desc>『#87 隠されたピラミッド/#88 集団失踪』
-宇宙人に関する目撃情報や現象を取り上げ、地球における宇宙人の存在を新たな方向から掘り下げる。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/812/812_812_771_1609_S07_LG.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch812" start="20261208230000 +0000" stop="20261209010000 +0000">
 		<title>ザ・山男 S1 #3&amp;#4(二) ◆男の生き様</title>
@@ -17165,17 +17174,11 @@ https://www.gaora.co.jp/</desc>
 ＜全8話＞</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/812/812_812_33R_1609_S00_LG.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch820" start="20261208223000 +0000" stop="20261208233000 +0000">
-		<title>【連日放送】ドイツ建設最前線 S1：ハンブルクの若き社長(二)</title>
-		<desc>連日放送
-トンネルの建設が続く。緊急時に避難できるルートは1つしかない。建設会社の若き社長ジョバンニは日々奮闘中。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/820.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch820" start="20261208233000 +0000" stop="20261209003000 +0000">
-		<title>【ミリタリーSP】ウェポン・アーチャー榴弾砲(二)</title>
-		<desc>ミリタリーSP
-スウェーデンを訪れたマックは、同国軍が誇るアーチャー榴弾砲の最新型を目にする。また、近未来兵器の最前線をレポート。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/820/820_820_864812.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch812" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ガニー軍曹のミリタリー大百科 #10 弾薬(二)</title>
+		<desc>世界初の弾薬を生み出した技術と歴史に迫る。装甲を突き破るほどの威力を持つ50口径の弾丸は燃料集積所を丸ごと爆破できるのか？
+＜全13話＞</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/812/812_812_735_1609_S00_LG.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch820" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>インフォマーシャル(日)</title>
@@ -17486,20 +17489,22 @@ https://www.gaora.co.jp/</desc>
 80メートルの高所にかかる古い橋の改修工事が進められている。ザールブリュッケンではスタジアムの工事が進む。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/820.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch830" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>鉄道・絶景の旅 #53</title>
-		<desc>日本国内の人気鉄道路線とその車内外からの絶景、さらには名所、旧跡、グルメ、温泉、名産品などその沿線の魅力や楽しみ方を余すところなく紹介！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000253903_0005.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch820" start="20261210233000 +0000" stop="20261211003000 +0000">
+		<title>【ミリタリーSP】ウェポン：近未来兵器(二)</title>
+		<desc>ミリタリーSP
+クロウというガンシステムは、敵に自分をさらすことなく相手を攻撃することを実現するのが近未来の兵器。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/820/820_820_864814.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch830" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>再発見！とっておきの台湾 #4</title>
-		<desc>グルメ、観光、自然等魅力満載の人気旅行先、台湾！世界中を旅してきたジャネット・シェが台湾のおすすめスポットを紹介！ Episode 4 台湾の魅力的スポット</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000252482_0004.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch830" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>インフォメーション</title>
+	<programme channel="hikaritv-ch820" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>インフォマーシャル(日)</title>
 		<desc>通販番組をお届けする30分</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000250242_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/820/820_820_111111.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch820" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>【名車一挙】名車再生！1982年式トヨタ・スープラ(二)</title>
+		<desc>名車一挙
+今回、修復するのは1982年式６気筒のトヨタ・スープラ。内装は古臭く、ヘッドガスケットや排気システムに不具合があり…。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/820/820_820_178255.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch830" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>日本ボロ宿紀行 #8</title>
@@ -17896,13 +17901,25 @@ https://www.gaora.co.jp/</desc>
 		<desc>鉄道ポスターに写し出された、心の風景と出会う旅。第６話「止別駅(釧網本線)と飯沼駅(明知鉄道)」２０１９年制作</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000245942_0006.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch832" start="20261208224600 +0000" stop="20261208230000 +0000">
-		<title>将棋）挑戦！テレビ将棋認定 No.1371</title>
-		<desc>番組進行：室谷由紀女流三段
-
-     ★解答応募〆切日★
-令和08年12月11日(金) 消印有効</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/832/832_832_S5795110.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch830" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>秘境駅の旅 #9</title>
+		<desc>利用者がほとんどいなくなってしまった駅、ひっそりと残る駅、なかなかたどり着けない駅。そんな秘境駅の旅へ出かけてみませんか。２０１７年制作</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000241862_0009.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch830" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>インフォメーション</title>
+		<desc>通販番組をお届けする30分</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000250242_0001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch830" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>日本ボロ宿紀行 #10</title>
+		<desc>“ボロ宿”それは決して悪口ではない。哀愁、郷愁、風情にわびさび。実在する愛すべき各地の“ボロ宿”を巡りながら、売れない歌手と事務所社長の営業の旅が始まる！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000254182_0010.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch830" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>感動の世界遺産 #53</title>
+		<desc>一度は訪れてみたい感動の世界遺産！世界遺産の真の姿を捉えた壮大な映像をお届け！！第53話 ピエモンテとロンバルディアのサクリ・モンティ（イタリア）など</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/830/830_830_TB0000253246_0005.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch832" start="20261208230000 +0000" stop="20261209010000 +0000">
 		<title>囲碁）第30期 ドコモ杯女流棋聖戦</title>
@@ -18354,20 +18371,34 @@ MC：戸島　花</desc>
 聞き手：脇田美代</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/832/832_832_I5782001.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch840" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>Rock'n Fish 102 高知スジアラゲーム</title>
-		<desc>ロックフィッシュゲームの奥深さや楽しさを追求していく『Rock’n Fish』。今回は高知県宿毛沖を舞台に、ロックフィッシュ界最高峰のターゲット“スジアラ”を狙う！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
+	<programme channel="hikaritv-ch832" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>囲碁）〈現代版〉坐隠談叢 No.37</title>
+		<desc>ゲスト：白江治彦七段 1</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/832.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch840" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>休日は釣りに夢中！ 55 佐賀県でムツゴロウに夢中</title>
-		<desc>人気インスタグラマー渕上万莉さんとその友達・にっしゃんが繰り広げるリアル釣行記。SNSを活用した気ままな釣女旅をゆる〜くお伝えします。今回は釣りではなく、漁！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
+	<programme channel="hikaritv-ch832" start="20261211000000 +0000" stop="20261211004500 +0000">
+		<title>囲碁）第5期 新竜星戦</title>
+		<desc>1回戦第5局
+福岡航太朗本因坊 vs 趙　治勲レジェンド
+解　説：伊田篤史九段
+MC：戸島　花</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/832.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch840" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>発見！すごかby九州 17 ライトゲーム</title>
-		<desc>日本各地の釣りガールたちが身近な釣りを紹介する『釣りますニッポン！』シリーズの九州版。今回は佐賀県唐津・呼子エリアが舞台。波止からライトゲームをお届けします！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
+	<programme channel="hikaritv-ch832" start="20261211004500 +0000" stop="20261211010000 +0000">
+		<title>囲碁）幽玄の間presents「ビシッと解決！ 棋譜診断」No.10</title>
+		<desc>切り違いへの対応
+［アマ五段同士の実戦譜］
+講　師：松本武久七段
+助手：大沢摩耶</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/832.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch832" start="20261211010000 +0000" stop="20261211023000 +0000">
+		<title>囲碁）第35期 竜星戦</title>
+		<desc>決勝トーナメント 1回戦 第8局
+福岡航太朗本因坊 vs 志田達哉八段
+解　説：Ｍ．レドモンド九段
+聞き手：高梨聖子</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/832.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch840" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>ブレイクタイム</title>
@@ -18634,15 +18665,20 @@ MC：戸島　花</desc>
 		<desc>釣りと共に野営することをモットーとするソルトルアーマン「釣れないおじさん」こと上宮則幸が、釣り・野営・たまに街ブラを楽しむ番組、その名も『海釣り幕営』！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch841" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>(再)双極銀玉武闘 PAIR PACHINKO BATTLE #303</title>
-		<desc>様々なパチンコ攻略誌において活躍中のライター達が男性・女性ペアでチームを組み対決！プライドをかけて挑む“ガチンコ”ペアバトル（第2第4月曜 22:00更新）</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
+	<programme channel="hikaritv-ch840" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>こちら東海です。DX 2 メガ盛りタイ！</title>
+		<desc>水産資源豊富な東海地方の伝統的な釣りや旬の釣りを全国に発信する『こちら東海です。』が、DXにパワーアップ！今回は三重県迫間浦のメガフロートでメガ盛りを狙う！？</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch841" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>男と女の狂詩曲 #14</title>
-		<desc>大人気パチンコタレント、木村魚拓、神谷玲子、ayasiによるノリ打ち実戦バラエティ。冒頭に繰り広げられる、3人によるショートドラマも見所。（第2第4土曜 22時更新)</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
+	<programme channel="hikaritv-ch840" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>ブレイクタイム</title>
+		<desc>季節に合わせた様々な内容をお届けします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch840" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>ワカサギマニアックス 30 千島克也＠福島県桧原湖</title>
+		<desc>初心者からファミリーまで楽しめるワカサギ釣り。その魅力はズバリ数釣り。しかし、何度か経験してみると思ったように数が伸びない…。そんな釣り人に送るのがこの番組。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/840.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch841" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>凸凹戦隊ゼニゲバン #143</title>
@@ -18945,16 +18981,21 @@ MC：戸島　花</desc>
 演出?や法則なども深掘りしていく！（第1第3水曜 22時更新)</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch842" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>ママパチ #67</title>
-		<desc>[隔週月曜23:00初回更新]なにかと忙しいママ・サラリーマン等じっくりパチンコを打つ時間のない人に短時間でも楽しめる「おすすめ機種」「狙い目スペック」をお届け！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/842/842_842_842315.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch841" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>いけぴのニキ狩リベンジ #11</title>
+		<desc>「いけぴ」こと池田清香が賞金首であるゲストと実戦対決！賞金首を狩って報奨金をゲットせよ！（第1第3月曜 21時更新)</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch842" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>ハセガワヤングマン #44</title>
-		<desc>番組内でのプレゼント応募・一部告知等は終了しております。
-番組中に映像の乱れやノイズが生じております。予めご了承ください。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/842/842_842_842777.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch841" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>嵐と松本 #263</title>
+		<desc>嵐と松本バッチが運や確率の限界を愛と知性と情熱で突き抜ける「超・挑戦型パチスロ番組」！
+（第1第3木曜 22:00更新）</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch841" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>サイトセブンアワー</title>
+		<desc>16人の精鋭たちによる、ガチ実戦＆ハードコア、100万円争奪バトル！「マネーの豚〜100万円争奪スロバトル〜　#17&amp;#18」</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/841.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch842" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>レディースバトル #58</title>
@@ -19210,25 +19251,16 @@ MC：戸島　花</desc>
 番組中に映像の乱れやノイズが生じております。予めご了承ください。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/842/842_842_842777.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch843" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>インフォメーション</title>
-		<desc>インフォメーション</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_shigeki.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch842" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>レディースバトル #60</title>
+		<desc>番組内でのプレゼント応募・一部告知等は終了しております。
+番組中に映像の乱れやノイズが生じております。予めご了承ください。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/842/842_842_842777.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch843" start="20261208230000 +0000" stop="20261208233000 +0000">
-		<title>三大話芸都市伝説 #4</title>
-		<desc>日本三大話芸の講談・落語・浪曲にてみんな大好き都市伝説を話す！語る！唸る！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_sandaiwagei.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch843" start="20261208233000 +0000" stop="20261209000000 +0000">
-		<title>THEナイフ #27</title>
-		<desc>くりとバッチのパチスロバラエティ！！</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_theknife.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch843" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>インフォメーション</title>
-		<desc>インフォメーション</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_shigeki.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	<programme channel="hikaritv-ch842" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>パチンコ超理論！ドテ助ジャイ #65</title>
+		<desc>[隔週土曜23:00初回更新]安心のムードメーカー『ドテチン』豊富な知識『助六』危険な感性『ジャイロ』。知識・腕前・解説力を持ち合わせた3人のガチ寄り実戦バラエティ！</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/842/842_842_842317.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch843" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>インフォメーション</title>
@@ -19651,10 +19683,25 @@ MC：戸島　花</desc>
 		<desc>キラキラアイドルたちのふるさと探訪バラエティ！</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_furusato.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch860" start="20261208190000 +0000" stop="20261208230000 +0000">
-		<title>ウェイクアップニュース</title>
-		<desc>▽国内外の最新・注目ニュース、お天気情報　▽トピックスやトレンド、季節の話題　▽速報は“ブレイキングニュース”</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/860.jpg" />
+	<programme channel="hikaritv-ch843" start="20261210233000 +0000" stop="20261211000000 +0000">
+		<title>いぎなり東北産のもっと夢中になって #19</title>
+		<desc>いぎなり東北産の初となる冠番組が登場</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_iginari.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch843" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>インフォメーション</title>
+		<desc>インフォメーション</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_shigeki.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch843" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>インフォメーション</title>
+		<desc>インフォメーション</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_shigeki.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
+	</programme>
+	<programme channel="hikaritv-ch843" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>インフォメーション</title>
+		<desc>インフォメーション</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/843/843_843_shigeki.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch860" start="20261208230000 +0000" stop="20261209070000 +0000">
 		<title>ストレートニュース</title>
@@ -19710,21 +19757,6 @@ MC：戸島　花</desc>
 		<title>ストレートニュース</title>
 		<desc>▽国内外の最新・注目ニュース、お天気情報　▽内閣官房長官　午前の定例会見　▽速報は“ブレイキングニュース”</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/860.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch861" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>ニュースナイト</title>
-		<desc>その日の重要な英国内および世界のニュースをお送りする。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch861" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>BBCワールドニュース・アメリカ</title>
-		<desc>ワシントンからアメリカのニュースを中心に、世界の最新ニュース、マーケット状況、スポーツの結果などを、お届けする。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch861" start="20261209000000 +0000" stop="20261209003000 +0000">
-		<title>BBCニュース</title>
-		<desc>世界の最新ニュースをお送りする。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch861" start="20261209003000 +0000" stop="20261209010000 +0000">
 		<title>ニュースキャスト</title>
@@ -20251,6 +20283,21 @@ MC：戸島　花</desc>
 		<desc>ワシントンからアメリカのニュースを中心に、世界の最新ニュース、マーケット状況、スポーツの結果などを、お届けする。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
 	</programme>
+	<programme channel="hikaritv-ch861" start="20261211000000 +0000" stop="20261211003000 +0000">
+		<title>BBCニュース</title>
+		<desc>世界の最新ニュースをお送りする。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch861" start="20261211003000 +0000" stop="20261211010000 +0000">
+		<title>ニュースキャスト</title>
+		<desc>その日のニュースについて軽妙なディスカッションを繰り広げる。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch861" start="20261211010000 +0000" stop="20261211013000 +0000">
+		<title>BBCニュース</title>
+		<desc>世界の最新ニュースをお送りする。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/861.jpg" />
+	</programme>
 	<programme channel="hikaritv-ch862" start="20261208190000 +0000" stop="20261209030000 +0000">
 		<title>日テレNEWS24</title>
 		<desc>24時間発信するニュース＆スポーツチャンネル「日テレNEWS24」▽放送中でもブレーキング(速報)で情報をアップデート</desc>
@@ -20285,17 +20332,6 @@ MC：戸島　花</desc>
 		<title>日テレNEWS24</title>
 		<desc>24時間発信するニュース＆スポーツチャンネル「日テレNEWS24」▽放送中でもブレーキング(速報)で情報をアップデート</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/862/862_862_NN0000026883.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch863" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>World Sport</title>
-		<desc>欧州サッカー、米4大スポーツNFL、MLB、NBA、NHL、ラグビー、ゴルフ、テニスまで、世界のスポーツの最新結果はこの番組でチェック！
-</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/863/863_863_WorldSportTitle.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
-	</programme>
-	<programme channel="hikaritv-ch863" start="20261208230000 +0000" stop="20261209000000 +0000">
-		<title>(二)ザ・ブリーフ</title>
-		<desc>ジム・シュートがワシントンDCから、アメリカと世界の最新ニュースを、アナリストの解説やコメンテーターの意見を交えながら わかりやすくお伝えします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/863/863_863_The_Brief_2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch863" start="20261209000000 +0000" stop="20261209010000 +0000">
 		<title>(二)エリン・バーネット・アウトフロント</title>
@@ -20607,18 +20643,16 @@ CNNワシントン首席特派員、ジェイク・タッパーが、政治、�
 		<desc>ジム・シュートがワシントンDCから、アメリカと世界の最新ニュースを、アナリストの解説やコメンテーターの意見を交えながら わかりやすくお伝えします。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/863/863_863_The_Brief_2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch876" start="20261208223000 +0000" stop="20261208230000 +0000">
-		<title>LE JOURNAL DE FRANCE 2</title>
-		<desc>フランス２ニュース
-フランス２がお届けするニュース。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/876.jpg" />
+	<programme channel="hikaritv-ch863" start="20261211000000 +0000" stop="20261211010000 +0000">
+		<title>(二)エリン・バーネット・アウトフロント</title>
+		<desc>エリン・バーネットが鋭い取材力と経済の詳しい知識を生かしてキャスターを務めます。最新ニュースに加え、キー・パーソンへのインタビューなど、多彩な内容でお送りします</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/863/863_863_EBOF_KA_2023_H_V2.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
-	<programme channel="hikaritv-ch876" start="20261208230000 +0000" stop="20261209000600 +0000">
-		<title>C DANS L'AIR</title>
-		<desc>セ・ダン・レール
-
-ジャーナリストやゲストが、今起きている重要な事件や議論を巻き起こしている問題を分析。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/876.jpg" />
+	<programme channel="hikaritv-ch863" start="20261211010000 +0000" stop="20261211020000 +0000">
+		<title>(二)アンダーソン・クーパー360°</title>
+		<desc>日本語同時通訳付。
+米国の最新トピックを全方向(360゜)で一望。司会はアンダーソン・クーパー。政治・経済からポップカルチャーまでリアル・アメリカを体験できます。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/iptv_thumb/202612/863/863_863_AndersonCooper360_12.jpg?type=resize&amp;width=640&amp;height=360&amp;quality=100" />
 	</programme>
 	<programme channel="hikaritv-ch876" start="20261209000600 +0000" stop="20261209010600 +0000">
 		<title>LE 23H</title>
@@ -21163,15 +21197,12 @@ TVモナコがお届けするニュース番組。
 ジャーナリストやゲストが、今起きている重要な事件や議論を巻き起こしている問題を分析。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/876.jpg" />
 	</programme>
-	<programme channel="hikaritv-ch877" start="20261208220000 +0000" stop="20261208230000 +0000">
-		<title>Fast Money</title>
-		<desc>米市場関係者が実際に売買した個別銘柄やセクターを踏まえながら、今後の投資戦略を披露します。英語放送。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/877.jpg" />
-	</programme>
-	<programme channel="hikaritv-ch877" start="20261208230000 +0000" stop="20261208231500 +0000">
-		<title>Squawk Box Asia</title>
-		<desc>ＣＮＢＣアジアを代表する番組のひとつ。最新ニュースから今一番話題となっているトピックス、そしてこれから話題になりそうなテーマまでお伝えします。</desc>
-		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/877.jpg" />
+	<programme channel="hikaritv-ch876" start="20261211000600 +0000" stop="20261211010600 +0000">
+		<title>LE 23H</title>
+		<desc>ニュース Franceinfo 23時
+
+フランス・アンフォ23時（フランス時間）の情報番組。フランス国内外の最新情報を解析、インタビューやルポルタージュをお届けする。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/876.jpg" />
 	</programme>
 	<programme channel="hikaritv-ch877" start="20261208231500 +0000" stop="20261209013000 +0000">
 		<title>朝エクスプレス</title>
@@ -21556,6 +21587,11 @@ TVモナコがお届けするニュース番組。
 	<programme channel="hikaritv-ch877" start="20261210230000 +0000" stop="20261210231500 +0000">
 		<title>Squawk Box Asia</title>
 		<desc>ＣＮＢＣアジアを代表する番組のひとつ。最新ニュースから今一番話題となっているトピックス、そしてこれから話題になりそうなテーマまでお伝えします。</desc>
+		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/877.jpg" />
+	</programme>
+	<programme channel="hikaritv-ch877" start="20261210231500 +0000" stop="20261211013000 +0000">
+		<title>朝エクスプレス</title>
+		<desc>9時の取引開始までに、米国をはじめとする海外市場の動向を踏まえ、その日のマーケットを動かす経済ニュースや株価材料を総点検。</desc>
 		<icon src="https://image-origin.hikaritv.net/tv/ch_logos/877.jpg" />
 	</programme>
 </tv>
